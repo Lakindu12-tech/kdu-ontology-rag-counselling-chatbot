@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+report/
+src/index_store/
+PROJECT_PLAN.md
+.env
+*.log
+.DS_Store
+Thumbs.db
+evidence/generate_diagrams.py
+evidence/capture_streamlit.py

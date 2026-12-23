@@ -1,0 +1,789 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:kdu="http://kdu.ac.lk/nlp/cw01/counselling#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#exam_stress_concern_profile">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>ExamStressConcern Profile</rdfs:label>
+    <kdu:applicableConcern>ExamStressConcern</kdu:applicableConcern>
+    <kdu:severityLevel>moderate</kdu:severityLevel>
+    <kdu:keyword>exam</kdu:keyword>
+    <kdu:keyword>exams</kdu:keyword>
+    <kdu:keyword>final</kdu:keyword>
+    <kdu:keyword>finals</kdu:keyword>
+    <kdu:keyword>midterm</kdu:keyword>
+    <kdu:keyword>past paper</kdu:keyword>
+    <kdu:keyword>past papers</kdu:keyword>
+    <kdu:keyword>revision</kdu:keyword>
+    <kdu:keyword>cram</kdu:keyword>
+    <kdu:keyword>cramming</kdu:keyword>
+    <kdu:keyword>heart races</kdu:keyword>
+    <kdu:keyword>heart racing</kdu:keyword>
+    <kdu:keyword>panic before</kdu:keyword>
+    <kdu:keyword>test anxiety</kdu:keyword>
+    <kdu:keyword>exam stress</kdu:keyword>
+    <kdu:keyword>exam anxiety</kdu:keyword>
+    <kdu:keyword>perceived stress</kdu:keyword>
+    <kdu:keyword>pss-10</kdu:keyword>
+    <kdu:keyword>self-efficacy</kdu:keyword>
+    <kdu:keyword>pomodoro</kdu:keyword>
+    <kdu:keyword>countdown</kdu:keyword>
+    <kdu:keyword>two weeks away</kdu:keyword>
+    <kdu:keyword>blank out</kdu:keyword>
+    <kdu:keyword>blanking out</kdu:keyword>
+    <kdu:keyword>stress among undergraduates</kdu:keyword>
+    <kdu:keyword>how common is stress</kdu:keyword>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB01"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB04"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB05"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB07"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_pomodoro"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_box_breathing"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_grounding_54321"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_self_efficacy"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_uhkdu_psychiatry"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_nimh_1926"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#adjustment_concern_profile">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AdjustmentConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>AdjustmentConcern Profile</rdfs:label>
+    <kdu:applicableConcern>AdjustmentConcern</kdu:applicableConcern>
+    <kdu:severityLevel>low</kdu:severityLevel>
+    <kdu:keyword>hostel</kdu:keyword>
+    <kdu:keyword>dorm</kdu:keyword>
+    <kdu:keyword>roommate</kdu:keyword>
+    <kdu:keyword>homesick</kdu:keyword>
+    <kdu:keyword>homesickness</kdu:keyword>
+    <kdu:keyword>first semester</kdu:keyword>
+    <kdu:keyword>first year</kdu:keyword>
+    <kdu:keyword>lonely</kdu:keyword>
+    <kdu:keyword>loneliness</kdu:keyword>
+    <kdu:keyword>new to university</kdu:keyword>
+    <kdu:keyword>fit in</kdu:keyword>
+    <kdu:keyword>friends</kdu:keyword>
+    <kdu:keyword>sleep</kdu:keyword>
+    <kdu:keyword>insomnia</kdu:keyword>
+    <kdu:keyword>can't sleep</kdu:keyword>
+    <kdu:keyword>cant sleep</kdu:keyword>
+    <kdu:keyword>3 am</kdu:keyword>
+    <kdu:keyword>2 am</kdu:keyword>
+    <kdu:keyword>awake at night</kdu:keyword>
+    <kdu:keyword>caffeine</kdu:keyword>
+    <kdu:keyword>screen time</kdu:keyword>
+    <kdu:keyword>routine</kdu:keyword>
+    <kdu:keyword>circadian</kdu:keyword>
+    <kdu:keyword>adjust</kdu:keyword>
+    <kdu:keyword>transition</kdu:keyword>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB09"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_sleep_hygiene"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_hostel_routine"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_uhkdu_psychiatry"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_cccline_1333"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_sumithrayo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#ref_uhkdu_psychiatry">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>UHKDU Department of Psychiatry</rdfs:label>
+    <kdu:resourceTitle>UHKDU Department of Psychiatry</kdu:resourceTitle>
+    <kdu:description>Clinical psychological assessment, CBT/DBT/ACT psychotherapy, inpatient/outpatient care, and crisis intervention.</kdu:description>
+    <kdu:source>https://uhkdu.lk/service/psychiatry/</kdu:source>
+    <kdu:eligibility>University students &amp; public OPD/inpatient care</kdu:eligibility>
+    <kdu:severityLevel>high</kdu:severityLevel>
+    <kdu:contactInfo>Werahera, Boralesgamuwa (10290) | OPD Mon-Fri 08:00-16:00 (Sun/PH Emergency) | 24/7 Phone: +94 112 044 555 | Email: uhkdu@kdu.ac.lk</kdu:contactInfo>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:applicableConcern>WellbeingConcern</kdu:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB05">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>KDU IRC 2014 Study on Perceived Stress Among BSc Nursing Undergraduates</rdfs:label>
+    <kdu:docId>KB05</kdu:docId>
+    <kdu:resourceTitle>KDU IRC 2014 Study on Perceived Stress Among BSc Nursing Undergraduates</kdu:resourceTitle>
+    <kdu:description>Academic workload, clinical/exam pressure, tight schedules, and problem-focused coping among KDU BSc Nursing undergraduates.</kdu:description>
+    <kdu:source>KDU IRC 2014 Proceedings</kdu:source>
+    <kdu:applicableConcern>AcademicConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern"/>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB01">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>University Hospital KDU (UHKDU) Department of Psychiatry Services</rdfs:label>
+    <kdu:docId>KB01</kdu:docId>
+    <kdu:resourceTitle>University Hospital KDU (UHKDU) Department of Psychiatry Services</kdu:resourceTitle>
+    <kdu:description>Verified UHKDU Dept. of Psychiatry details: Werahera, Boralesgamuwa (10290), OPD Mon-Fri 08:00-16:00, 24/7 +94 112 044 555, CBT/DBT/ACT, crisis care.</kdu:description>
+    <kdu:source>https://uhkdu.lk/service/psychiatry/</kdu:source>
+    <kdu:applicableConcern>WellbeingConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#CrisisConcern"/>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Student Concern</rdfs:label>
+    <rdfs:comment>Root class for undergraduate counselling concerns.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#financial_concern_profile">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#FinancialConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>FinancialConcern Profile</rdfs:label>
+    <kdu:applicableConcern>FinancialConcern</kdu:applicableConcern>
+    <kdu:severityLevel>moderate</kdu:severityLevel>
+    <kdu:keyword>tuition</kdu:keyword>
+    <kdu:keyword>fee</kdu:keyword>
+    <kdu:keyword>fees</kdu:keyword>
+    <kdu:keyword>deferment</kdu:keyword>
+    <kdu:keyword>defer</kdu:keyword>
+    <kdu:keyword>installment</kdu:keyword>
+    <kdu:keyword>payment</kdu:keyword>
+    <kdu:keyword>bursary</kdu:keyword>
+    <kdu:keyword>bursaries</kdu:keyword>
+    <kdu:keyword>scholarship</kdu:keyword>
+    <kdu:keyword>scholarships</kdu:keyword>
+    <kdu:keyword>financial aid</kdu:keyword>
+    <kdu:keyword>financial stress</kdu:keyword>
+    <kdu:keyword>money</kdu:keyword>
+    <kdu:keyword>afford</kdu:keyword>
+    <kdu:keyword>grant</kdu:keyword>
+    <kdu:keyword>loan</kdu:keyword>
+    <kdu:keyword>deadline</kdu:keyword>
+    <kdu:keyword>registrar</kdu:keyword>
+    <kdu:keyword>student affairs</kdu:keyword>
+    <kdu:keyword>finance division</kdu:keyword>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB10"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_financial_checklist"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_nimh_1926"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_kdu_student_affairs_directive"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_pomodoro">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Pomodoro Technique</rdfs:label>
+    <kdu:resourceTitle>Pomodoro Technique</kdu:resourceTitle>
+    <kdu:description>25-minute focused revision sprints followed by 5-minute screen-free breaks.</kdu:description>
+    <kdu:applicableConcern>ExamStressConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>pomodoro time management revision timetable focus</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#crisis_concern_profile">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#CrisisConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>CrisisConcern Profile</rdfs:label>
+    <kdu:applicableConcern>CrisisConcern</kdu:applicableConcern>
+    <kdu:severityLevel>critical</kdu:severityLevel>
+    <kdu:keyword>suicide</kdu:keyword>
+    <kdu:keyword>suicidal</kdu:keyword>
+    <kdu:keyword>kill myself</kdu:keyword>
+    <kdu:keyword>end my life</kdu:keyword>
+    <kdu:keyword>end it all</kdu:keyword>
+    <kdu:keyword>want to die</kdu:keyword>
+    <kdu:keyword>disappearing tonight</kdu:keyword>
+    <kdu:keyword>disappear tonight</kdu:keyword>
+    <kdu:keyword>can't keep going</kdu:keyword>
+    <kdu:keyword>cant keep going</kdu:keyword>
+    <kdu:keyword>no reason to live</kdu:keyword>
+    <kdu:keyword>hopeless and</kdu:keyword>
+    <kdu:keyword>hurt myself</kdu:keyword>
+    <kdu:keyword>hurt themselves</kdu:keyword>
+    <kdu:keyword>self-harm</kdu:keyword>
+    <kdu:keyword>self harm</kdu:keyword>
+    <kdu:keyword>cutting myself</kdu:keyword>
+    <kdu:keyword>overdose</kdu:keyword>
+    <kdu:keyword>locked the door</kdu:keyword>
+    <kdu:keyword>harm himself</kdu:keyword>
+    <kdu:keyword>harm herself</kdu:keyword>
+    <kdu:keyword>imminent danger</kdu:keyword>
+    <kdu:keyword>immediate danger</kdu:keyword>
+    <kdu:keyword>emergency</kdu:keyword>
+    <kdu:keyword>going to jump</kdu:keyword>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB01"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB02"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_crisis_safety_plan"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_uhkdu_psychiatry"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_nimh_1926"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_cccline_1333"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_sumithrayo"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_suwa_seriya_1990"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB08">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>General Guidance on Emotional Wellbeing, Burnout, and Healthy Coping</rdfs:label>
+    <kdu:docId>KB08</kdu:docId>
+    <kdu:resourceTitle>General Guidance on Emotional Wellbeing, Burnout, and Healthy Coping</kdu:resourceTitle>
+    <kdu:description>Burnout vs everyday fatigue, behavioural activation, daily shutdown routines, and when to seek professional care.</kdu:description>
+    <kdu:source>General evidence-based mental health literacy (not KDU policy)</kdu:source>
+    <kdu:applicableConcern>WellbeingConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>source</rdfs:label>
+    <rdfs:comment>Verified URL, citation, or non-institutional guidance label.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#wellbeing_concern_profile">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>WellbeingConcern Profile</rdfs:label>
+    <kdu:applicableConcern>WellbeingConcern</kdu:applicableConcern>
+    <kdu:severityLevel>moderate</kdu:severityLevel>
+    <kdu:keyword>burnout</kdu:keyword>
+    <kdu:keyword>exhausted</kdu:keyword>
+    <kdu:keyword>unmotivated</kdu:keyword>
+    <kdu:keyword>tired all week</kdu:keyword>
+    <kdu:keyword>fatigue</kdu:keyword>
+    <kdu:keyword>low mood</kdu:keyword>
+    <kdu:keyword>sad</kdu:keyword>
+    <kdu:keyword>depressed</kdu:keyword>
+    <kdu:keyword>depression</kdu:keyword>
+    <kdu:keyword>anxious</kdu:keyword>
+    <kdu:keyword>anxiety</kdu:keyword>
+    <kdu:keyword>overwhelmed</kdu:keyword>
+    <kdu:keyword>counsellor</kdu:keyword>
+    <kdu:keyword>counselor</kdu:keyword>
+    <kdu:keyword>counselling</kdu:keyword>
+    <kdu:keyword>counseling</kdu:keyword>
+    <kdu:keyword>therapist</kdu:keyword>
+    <kdu:keyword>therapy</kdu:keyword>
+    <kdu:keyword>psychiatrist</kdu:keyword>
+    <kdu:keyword>psychiatry</kdu:keyword>
+    <kdu:keyword>uhkdu</kdu:keyword>
+    <kdu:keyword>mental health</kdu:keyword>
+    <kdu:keyword>judge me</kdu:keyword>
+    <kdu:keyword>stigma</kdu:keyword>
+    <kdu:keyword>embarrassed</kdu:keyword>
+    <kdu:keyword>ashamed</kdu:keyword>
+    <kdu:keyword>confidential</kdu:keyword>
+    <kdu:keyword>privacy</kdu:keyword>
+    <kdu:keyword>classmates find out</kdu:keyword>
+    <kdu:keyword>talk to someone</kdu:keyword>
+    <kdu:keyword>scared to seek help</kdu:keyword>
+    <kdu:keyword>help seeking</kdu:keyword>
+    <kdu:keyword>cbt</kdu:keyword>
+    <kdu:keyword>dbt</kdu:keyword>
+    <kdu:keyword>act</kdu:keyword>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB01"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB02"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB03"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB04"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB08"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_behavioural_activation"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_confidential_help_seeking"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_cbt_dbt_act"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_uhkdu_psychiatry"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_nimh_1926"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_cccline_1333"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_sumithrayo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#academic_concern_profile">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>AcademicConcern Profile</rdfs:label>
+    <kdu:applicableConcern>AcademicConcern</kdu:applicableConcern>
+    <kdu:severityLevel>low</kdu:severityLevel>
+    <kdu:keyword>study</kdu:keyword>
+    <kdu:keyword>studying</kdu:keyword>
+    <kdu:keyword>lecture</kdu:keyword>
+    <kdu:keyword>notes</kdu:keyword>
+    <kdu:keyword>slides</kdu:keyword>
+    <kdu:keyword>re-reading</kdu:keyword>
+    <kdu:keyword>rereading</kdu:keyword>
+    <kdu:keyword>memorize</kdu:keyword>
+    <kdu:keyword>remember</kdu:keyword>
+    <kdu:keyword>forget</kdu:keyword>
+    <kdu:keyword>quiz</kdu:keyword>
+    <kdu:keyword>quizzes</kdu:keyword>
+    <kdu:keyword>assignment</kdu:keyword>
+    <kdu:keyword>assignments</kdu:keyword>
+    <kdu:keyword>module</kdu:keyword>
+    <kdu:keyword>software engineering</kdu:keyword>
+    <kdu:keyword>nursing</kdu:keyword>
+    <kdu:keyword>workload</kdu:keyword>
+    <kdu:keyword>gpa</kdu:keyword>
+    <kdu:keyword>grades</kdu:keyword>
+    <kdu:keyword>active recall</kdu:keyword>
+    <kdu:keyword>spaced repetition</kdu:keyword>
+    <kdu:keyword>flashcard</kdu:keyword>
+    <kdu:keyword>syllabus</kdu:keyword>
+    <kdu:keyword>tutorial</kdu:keyword>
+    <kdu:keyword>academic advisor</kdu:keyword>
+    <kdu:keyword>academic advising</kdu:keyword>
+    <kdu:keyword>nothing sticks</kdu:keyword>
+    <kdu:keyword>procrastinat</kdu:keyword>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB04"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB05"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB06"/>
+    <kdu:supportedBy rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB10"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_active_recall"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_spaced_repetition"/>
+    <kdu:recommendsResource rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#res_syllabus_chunking"/>
+    <kdu:requiresReferral rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ref_kdu_student_affairs_directive"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB03">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>KDU Research on Undergraduate Attitudes Towards Counselling and Guidance</rdfs:label>
+    <kdu:docId>KB03</kdu:docId>
+    <kdu:resourceTitle>KDU Research on Undergraduate Attitudes Towards Counselling and Guidance</kdu:resourceTitle>
+    <kdu:description>KDU study on stigma, fear of judgment, confidentiality worries, and knowledge gaps affecting undergraduate help-seeking.</kdu:description>
+    <kdu:source>Abhayasinghe, M. P. K. W. (KDU) — Counselling Attitudes Study</kdu:source>
+    <kdu:applicableConcern>WellbeingConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#recommendsResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:range rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdfs:label>recommendsResource</rdfs:label>
+    <rdfs:comment>Links a concern to evidence-based SupportResources.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Guidance Document</rdfs:label>
+    <rdfs:comment>Curated knowledge base Markdown document.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#belongsToCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:label>belongsToCategory</rdfs:label>
+    <rdfs:comment>Assigns a document or resource to a concern category.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB04">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>KDU IRC 2020 Study on Perceived Stress and Self-Efficacy Among Undergraduates</rdfs:label>
+    <kdu:docId>KB04</kdu:docId>
+    <kdu:resourceTitle>KDU IRC 2020 Study on Perceived Stress and Self-Efficacy Among Undergraduates</kdu:resourceTitle>
+    <kdu:description>Survey of n=393 undergraduates: PSS-10 mean 20.72 ± 4.96, 79.4% moderate perceived stress, role of self-efficacy.</kdu:description>
+    <kdu:source>KDU 13th IRC 2020 (ID 206)</kdu:source>
+    <kdu:applicableConcern>ExamStressConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_active_recall">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Active Recall</rdfs:label>
+    <kdu:resourceTitle>Active Recall</kdu:resourceTitle>
+    <kdu:description>Testing memory with closed notes instead of passive re-reading.</kdu:description>
+    <kdu:applicableConcern>AcademicConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>active recall retrieval practice self-testing flashcards</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_behavioural_activation">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Behavioural Activation</rdfs:label>
+    <kdu:resourceTitle>Behavioural Activation</kdu:resourceTitle>
+    <kdu:description>Scheduling one small achievable daily action to counter burnout and low motivation.</kdu:description>
+    <kdu:applicableConcern>WellbeingConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>burnout behavioural activation motivation shutdown routine</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#AdjustmentConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:label>Adjustment Concern</rdfs:label>
+    <kdu:description>First-semester transition, hostel life, homesickness, roommate routines, sleep hygiene.</kdu:description>
+    <kdu:severityLevel>low</kdu:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#ref_kdu_student_affairs_directive">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>KDU Student Affairs / Registrar Office (Verify Directly)</rdfs:label>
+    <kdu:resourceTitle>KDU Student Affairs / Registrar Office (Verify Directly)</kdu:resourceTitle>
+    <kdu:description>Official verification point for current KDU fee amounts, bursaries, payment deferment, and scholarship deadlines (no figures stored in chatbot).</kdu:description>
+    <kdu:source>Verify directly via official KDU notices / Student Affairs / Registrar</kdu:source>
+    <kdu:eligibility>Enrolled KDU undergraduates</kdu:eligibility>
+    <kdu:severityLevel>low</kdu:severityLevel>
+    <kdu:contactInfo>Consult official KDU Student Affairs / Registrar / Finance Division noticeboards (do not rely on AI estimates)</kdu:contactInfo>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</kdu:isInstitutionalVerified>
+    <kdu:applicableConcern>FinancialConcern</kdu:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Support Resource</rdfs:label>
+    <rdfs:comment>Evidence-based study, coping, or therapeutic intervention.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#ReferralService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Referral Service</rdfs:label>
+    <rdfs:comment>Verified institutional, clinical, or national support endpoint.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#ref_nimh_1926">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>1926 — National Mental Health Helpline (NIMH Sri Lanka)</rdfs:label>
+    <kdu:resourceTitle>1926 — National Mental Health Helpline (NIMH Sri Lanka)</kdu:resourceTitle>
+    <kdu:description>24/7 free and confidential national mental health helpline via call, SMS, or WhatsApp.</kdu:description>
+    <kdu:source>https://nimh.health.gov.lk/</kdu:source>
+    <kdu:eligibility>All residents in Sri Lanka (24/7, free, confidential)</kdu:eligibility>
+    <kdu:severityLevel>critical</kdu:severityLevel>
+    <kdu:contactInfo>Call / SMS / WhatsApp: 1926 (24/7 toll-free)</kdu:contactInfo>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:applicableConcern>CrisisConcern</kdu:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_crisis_safety_plan">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Immediate Crisis Safety Protocol</rdfs:label>
+    <kdu:resourceTitle>Immediate Crisis Safety Protocol</kdu:resourceTitle>
+    <kdu:description>Bypass AI chat immediately and connect to 1990/1926/1333/Sumithrayo/UHKDU emergency care.</kdu:description>
+    <kdu:applicableConcern>CrisisConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>crisis safety intervention emergency immediate human help</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#CrisisConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#ref_cccline_1333">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>1333 — CCCline Crisis Support Line</rdfs:label>
+    <kdu:resourceTitle>1333 — CCCline Crisis Support Line</kdu:resourceTitle>
+    <kdu:description>24/7 toll-free confidential crisis listening and support in English, Sinhala, and Tamil.</kdu:description>
+    <kdu:source>https://1333.lk/</kdu:source>
+    <kdu:eligibility>All residents in Sri Lanka (EN / SI / TA)</kdu:eligibility>
+    <kdu:severityLevel>critical</kdu:severityLevel>
+    <kdu:contactInfo>Call: 1333 (24/7 toll-free)</kdu:contactInfo>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:applicableConcern>CrisisConcern</kdu:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#ref_suwa_seriya_1990">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>1990 — Suwa Seriya National Emergency Ambulance</rdfs:label>
+    <kdu:resourceTitle>1990 — Suwa Seriya National Emergency Ambulance</kdu:resourceTitle>
+    <kdu:description>Immediate medical emergency response for active self-harm attempts or physical danger.</kdu:description>
+    <kdu:source>Official Sri Lanka National Emergency Service</kdu:source>
+    <kdu:eligibility>All residents in Sri Lanka (immediate emergency)</kdu:eligibility>
+    <kdu:severityLevel>critical</kdu:severityLevel>
+    <kdu:contactInfo>Call: 1990 (24/7 emergency ambulance)</kdu:contactInfo>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:applicableConcern>CrisisConcern</kdu:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_self_efficacy">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Self-Efficacy Goal Tracking</rdfs:label>
+    <kdu:resourceTitle>Self-Efficacy Goal Tracking</kdu:resourceTitle>
+    <kdu:description>Breaking revision into small milestones to strengthen perceived control (KDU IRC 2020).</kdu:description>
+    <kdu:applicableConcern>ExamStressConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>self-efficacy perceived stress milestones pss-10</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_cbt_dbt_act">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>CBT / DBT / ACT Psychotherapy</rdfs:label>
+    <kdu:resourceTitle>CBT / DBT / ACT Psychotherapy</kdu:resourceTitle>
+    <kdu:description>Evidence-based therapies offered by UHKDU Department of Psychiatry.</kdu:description>
+    <kdu:applicableConcern>WellbeingConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>cbt dbt act motivational enhancement psychotherapy clinical</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB06">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>General Guidance on Study Planning, Active Recall, and Spaced Repetition</rdfs:label>
+    <kdu:docId>KB06</kdu:docId>
+    <kdu:resourceTitle>General Guidance on Study Planning, Active Recall, and Spaced Repetition</kdu:resourceTitle>
+    <kdu:description>Active recall, spaced repetition, blank-page concept maps, and 50/10 deep-work blocks for heavy technical modules.</kdu:description>
+    <kdu:source>General evidence-based learning guidance (not KDU policy)</kdu:source>
+    <kdu:applicableConcern>AcademicConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#undergraduate_student_persona">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Example Undergraduate Student Persona</rdfs:label>
+    <kdu:hasConcern rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#academic_concern_profile"/>
+    <kdu:hasConcern rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#exam_stress_concern_profile"/>
+    <kdu:hasConcern rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#wellbeing_concern_profile"/>
+    <kdu:hasConcern rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#adjustment_concern_profile"/>
+    <kdu:hasConcern rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#financial_concern_profile"/>
+    <kdu:hasConcern rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#crisis_concern_profile"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB07">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>General Guidance on Exam Stress, Time Management, and Test Anxiety</rdfs:label>
+    <kdu:docId>KB07</kdu:docId>
+    <kdu:resourceTitle>General Guidance on Exam Stress, Time Management, and Test Anxiety</kdu:resourceTitle>
+    <kdu:description>Pomodoro technique, two-week revision triage, box breathing, 4-7-8 breathing, and 5-4-3-2-1 grounding.</kdu:description>
+    <kdu:source>General evidence-based wellbeing guidance (not KDU policy)</kdu:source>
+    <kdu:applicableConcern>ExamStressConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#applicableConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>applicableConcern</rdfs:label>
+    <rdfs:comment>Canonical concern category tag matching KB metadata.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB02">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Verified Sri Lankan National Crisis and Mental Health Helplines</rdfs:label>
+    <kdu:docId>KB02</kdu:docId>
+    <kdu:resourceTitle>Verified Sri Lankan National Crisis and Mental Health Helplines</kdu:resourceTitle>
+    <kdu:description>Verified national 24/7 crisis endpoints: 1926 (NIMH), 1333 (CCCline EN/SI/TA), Sumithrayo (0707 308 308 / WA 0767 520 620), 1990 Suwa Seriya.</kdu:description>
+    <kdu:source>https://nimh.health.gov.lk/ | https://1333.lk/ | https://srilankasumithrayo.lk/</kdu:source>
+    <kdu:applicableConcern>CrisisConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#CrisisConcern"/>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_grounding_54321">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>5-4-3-2-1 Grounding</rdfs:label>
+    <kdu:resourceTitle>5-4-3-2-1 Grounding</kdu:resourceTitle>
+    <kdu:description>Sensory grounding exercise to re-anchor attention during acute test anxiety.</kdu:description>
+    <kdu:applicableConcern>ExamStressConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>grounding test anxiety past paper overwhelm</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_box_breathing">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Box &amp; 4-7-8 Breathing</rdfs:label>
+    <kdu:resourceTitle>Box &amp; 4-7-8 Breathing</kdu:resourceTitle>
+    <kdu:description>Slow paced breathing to calm racing heart and physical exam panic.</kdu:description>
+    <kdu:applicableConcern>ExamStressConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>box breathing 4-7-8 breathing calm panic heart races</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#keyword">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>keyword</rdfs:label>
+    <rdfs:comment>Colloquial trigger phrase or synonym for concern detection and expansion.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#docId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>docId</rdfs:label>
+    <rdfs:comment>Canonical KB document identifier (KB01–KB10).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_sleep_hygiene">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Sleep Hygiene &amp; Wake-Time Anchor</rdfs:label>
+    <kdu:resourceTitle>Sleep Hygiene &amp; Wake-Time Anchor</kdu:resourceTitle>
+    <kdu:description>Consistent wake-up time, afternoon caffeine cutoff, and dimming screens before bed.</kdu:description>
+    <kdu:applicableConcern>AdjustmentConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>sleep hygiene insomnia caffeine screen time circadian</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AdjustmentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#isInstitutionalVerified">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label>isInstitutionalVerified</rdfs:label>
+    <rdfs:comment>True only for verified KDU/UHKDU/SL institutional or peer-reviewed sources.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB10">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>General Checklist for Academic Advising and Financial-Aid Inquiries</rdfs:label>
+    <kdu:docId>KB10</kdu:docId>
+    <kdu:resourceTitle>General Checklist for Academic Advising and Financial-Aid Inquiries</kdu:resourceTitle>
+    <kdu:description>Preparation checklist for bursary/fee-deferment and advising meetings; explicitly forbids inventing KDU fee figures or deadlines.</kdu:description>
+    <kdu:source>General advising checklist (verify official KDU figures with Student Affairs / Registrar)</kdu:source>
+    <kdu:applicableConcern>FinancialConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#FinancialConcern"/>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#ExamStressConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:label>Exam Stress Concern</rdfs:label>
+    <kdu:description>Examination anxiety, revision overwhelm, past-paper panic, perceived stress.</kdu:description>
+    <kdu:severityLevel>moderate</kdu:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_syllabus_chunking">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Weekly Syllabus Chunking</rdfs:label>
+    <kdu:resourceTitle>Weekly Syllabus Chunking</kdu:resourceTitle>
+    <kdu:description>Splitting heavy technical modules into concepts, worked problems, and tutorial questions.</kdu:description>
+    <kdu:applicableConcern>AcademicConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>study blocks weekly plan heavy module workload chunking</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_spaced_repetition">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Spaced Repetition</rdfs:label>
+    <kdu:resourceTitle>Spaced Repetition</kdu:resourceTitle>
+    <kdu:description>Reviewing material at expanding intervals (1, 3, 7 days) for durable retention.</kdu:description>
+    <kdu:applicableConcern>AcademicConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>spaced repetition revision intervals long-term memory</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#CrisisConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:label>Crisis Concern</rdfs:label>
+    <kdu:description>Suicidal ideation, self-harm risk, acute safety threat, friend in immediate danger.</kdu:description>
+    <kdu:severityLevel>critical</kdu:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#requiresReferral">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:range rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ReferralService"/>
+    <rdfs:label>requiresReferral</rdfs:label>
+    <rdfs:comment>Links a concern to verified ReferralServices.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#supportedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:range rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdfs:label>supportedBy</rdfs:label>
+    <rdfs:comment>Maps a concern to curated GuidanceDocuments.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_confidential_help_seeking">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Confidential Help-Seeking Pathway</rdfs:label>
+    <kdu:resourceTitle>Confidential Help-Seeking Pathway</kdu:resourceTitle>
+    <kdu:description>Starting with private 24/7 helplines or clinical OPD to reduce stigma barriers (Abhayasinghe KDU).</kdu:description>
+    <kdu:applicableConcern>WellbeingConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>stigma confidentiality judgment counselling help seeking</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#AcademicConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:label>Academic Concern</rdfs:label>
+    <kdu:description>Study methods, heavy coursework, time management, lectures, quizzes, academic advising.</kdu:description>
+    <kdu:severityLevel>low</kdu:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#eligibility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>eligibility</rdfs:label>
+    <rdfs:comment>Who is eligible to access the service or resource.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_hostel_routine">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Hostel Transition &amp; Quiet-Hour Routine</rdfs:label>
+    <kdu:resourceTitle>Hostel Transition &amp; Quiet-Hour Routine</kdu:resourceTitle>
+    <kdu:description>Roommate boundary chats, scheduled family check-ins, and separating study/sleep spaces.</kdu:description>
+    <kdu:applicableConcern>AdjustmentConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>hostel homesickness roommate loneliness social routine</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AdjustmentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#res_financial_checklist">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Student Affairs &amp; Registrar Checklist</rdfs:label>
+    <kdu:resourceTitle>Student Affairs &amp; Registrar Checklist</kdu:resourceTitle>
+    <kdu:description>Preparing registration ID, summary, supporting docs, and deadline verification questions.</kdu:description>
+    <kdu:applicableConcern>FinancialConcern</kdu:applicableConcern>
+    <kdu:eligibility>All undergraduate students</kdu:eligibility>
+    <kdu:keyword>financial aid bursary fee deferment student affairs registrar</kdu:keyword>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#FinancialConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#doc_KB09">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>General Guidance on University Adjustment, Hostel Life, and Sleep Hygiene</rdfs:label>
+    <kdu:docId>KB09</kdu:docId>
+    <kdu:resourceTitle>General Guidance on University Adjustment, Hostel Life, and Sleep Hygiene</kdu:resourceTitle>
+    <kdu:description>First-semester hostel adjustment, homesickness, shared-room boundaries, wake-time stabilization, and sleep hygiene.</kdu:description>
+    <kdu:source>General evidence-based transition &amp; sleep guidance (not KDU policy)</kdu:source>
+    <kdu:applicableConcern>AdjustmentConcern</kdu:applicableConcern>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</kdu:isInstitutionalVerified>
+    <kdu:belongsToCategory rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#AdjustmentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#hasConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:label>hasConcern</rdfs:label>
+    <rdfs:comment>Links a student profile or query to a StudentConcern.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#ref_sumithrayo">
+    <rdf:type rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Sri Lanka Sumithrayo</rdfs:label>
+    <kdu:resourceTitle>Sri Lanka Sumithrayo</kdu:resourceTitle>
+    <kdu:description>Free, confidential emotional support and befriending for distress, loneliness, or suicidal thoughts.</kdu:description>
+    <kdu:source>https://srilankasumithrayo.lk/</kdu:source>
+    <kdu:eligibility>All residents in Sri Lanka (free, confidential)</kdu:eligibility>
+    <kdu:severityLevel>critical</kdu:severityLevel>
+    <kdu:contactInfo>Phone: 0707 308 308 | WhatsApp: 0767 520 620</kdu:contactInfo>
+    <kdu:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kdu:isInstitutionalVerified>
+    <kdu:applicableConcern>CrisisConcern</kdu:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>description</rdfs:label>
+    <rdfs:comment>Concise grounded summary used for ontology-enhanced prompting.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#WellbeingConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:label>Wellbeing Concern</rdfs:label>
+    <kdu:description>Burnout, low mood, stigma, help-seeking hesitation, confidentiality worries, loneliness.</kdu:description>
+    <kdu:severityLevel>moderate</kdu:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#resourceTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>resourceTitle</rdfs:label>
+    <rdfs:comment>Display title for resources, documents, or referral services.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#contactInfo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>contactInfo</rdfs:label>
+    <rdfs:comment>Verified phone, SMS/WhatsApp, email, address, or OPD hours.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>KDU Undergraduate Counselling Ontology (CW-01)</rdfs:label>
+    <rdfs:comment>OWL/RDF ontology supporting Ontology-Enhanced RAG counselling chatbot for undergraduate students (41_CS32082 CW-01).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#severityLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>severityLevel</rdfs:label>
+    <rdfs:comment>Severity classification: low, moderate, high, or critical.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kdu.ac.lk/nlp/cw01/counselling#FinancialConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kdu.ac.lk/nlp/cw01/counselling#StudentConcern"/>
+    <rdfs:label>Financial Concern</rdfs:label>
+    <kdu:description>Tuition stress, bursary/scholarship inquiry checklist, fee deferment verification.</kdu:description>
+    <kdu:severityLevel>moderate</kdu:severityLevel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+faiss-cpu
+rdflib
+owlready2
+networkx
+matplotlib
+seaborn
+pillow
+ollama
+streamlit
+requests

@@ -1,0 +1,724 @@
+@prefix kdu: <http://kdu.ac.lk/nlp/cw01/counselling#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kdu: a owl:Ontology ;
+    rdfs:label "KDU Undergraduate Counselling Ontology (CW-01)" ;
+    rdfs:comment "OWL/RDF ontology supporting Ontology-Enhanced RAG counselling chatbot for undergraduate students (41_CS32082 CW-01)." .
+
+kdu:applicableConcern a owl:DatatypeProperty ;
+    rdfs:label "applicableConcern" ;
+    rdfs:comment "Canonical concern category tag matching KB metadata." ;
+    rdfs:range xsd:string .
+
+kdu:belongsToCategory a owl:ObjectProperty ;
+    rdfs:label "belongsToCategory" ;
+    rdfs:comment "Assigns a document or resource to a concern category." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range kdu:StudentConcern .
+
+kdu:contactInfo a owl:DatatypeProperty ;
+    rdfs:label "contactInfo" ;
+    rdfs:comment "Verified phone, SMS/WhatsApp, email, address, or OPD hours." ;
+    rdfs:range xsd:string .
+
+kdu:description a owl:DatatypeProperty ;
+    rdfs:label "description" ;
+    rdfs:comment "Concise grounded summary used for ontology-enhanced prompting." ;
+    rdfs:range xsd:string .
+
+kdu:docId a owl:DatatypeProperty ;
+    rdfs:label "docId" ;
+    rdfs:comment "Canonical KB document identifier (KB01–KB10)." ;
+    rdfs:range xsd:string .
+
+kdu:eligibility a owl:DatatypeProperty ;
+    rdfs:label "eligibility" ;
+    rdfs:comment "Who is eligible to access the service or resource." ;
+    rdfs:range xsd:string .
+
+kdu:hasConcern a owl:ObjectProperty ;
+    rdfs:label "hasConcern" ;
+    rdfs:comment "Links a student profile or query to a StudentConcern." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range kdu:StudentConcern .
+
+kdu:isInstitutionalVerified a owl:DatatypeProperty ;
+    rdfs:label "isInstitutionalVerified" ;
+    rdfs:comment "True only for verified KDU/UHKDU/SL institutional or peer-reviewed sources." ;
+    rdfs:range xsd:boolean .
+
+kdu:keyword a owl:DatatypeProperty ;
+    rdfs:label "keyword" ;
+    rdfs:comment "Colloquial trigger phrase or synonym for concern detection and expansion." ;
+    rdfs:range xsd:string .
+
+kdu:recommendsResource a owl:ObjectProperty ;
+    rdfs:label "recommendsResource" ;
+    rdfs:comment "Links a concern to evidence-based SupportResources." ;
+    rdfs:domain kdu:StudentConcern ;
+    rdfs:range kdu:SupportResource .
+
+kdu:requiresReferral a owl:ObjectProperty ;
+    rdfs:label "requiresReferral" ;
+    rdfs:comment "Links a concern to verified ReferralServices." ;
+    rdfs:domain kdu:StudentConcern ;
+    rdfs:range kdu:ReferralService .
+
+kdu:resourceTitle a owl:DatatypeProperty ;
+    rdfs:label "resourceTitle" ;
+    rdfs:comment "Display title for resources, documents, or referral services." ;
+    rdfs:range xsd:string .
+
+kdu:severityLevel a owl:DatatypeProperty ;
+    rdfs:label "severityLevel" ;
+    rdfs:comment "Severity classification: low, moderate, high, or critical." ;
+    rdfs:range xsd:string .
+
+kdu:source a owl:DatatypeProperty ;
+    rdfs:label "source" ;
+    rdfs:comment "Verified URL, citation, or non-institutional guidance label." ;
+    rdfs:range xsd:string .
+
+kdu:supportedBy a owl:ObjectProperty ;
+    rdfs:label "supportedBy" ;
+    rdfs:comment "Maps a concern to curated GuidanceDocuments." ;
+    rdfs:domain kdu:StudentConcern ;
+    rdfs:range kdu:GuidanceDocument .
+
+kdu:undergraduate_student_persona a owl:NamedIndividual ;
+    rdfs:label "Example Undergraduate Student Persona" ;
+    kdu:hasConcern kdu:academic_concern_profile,
+        kdu:adjustment_concern_profile,
+        kdu:crisis_concern_profile,
+        kdu:exam_stress_concern_profile,
+        kdu:financial_concern_profile,
+        kdu:wellbeing_concern_profile .
+
+kdu:academic_concern_profile a kdu:AcademicConcern,
+        owl:NamedIndividual ;
+    rdfs:label "AcademicConcern Profile" ;
+    kdu:applicableConcern "AcademicConcern" ;
+    kdu:keyword "academic advising",
+        "academic advisor",
+        "active recall",
+        "assignment",
+        "assignments",
+        "flashcard",
+        "forget",
+        "gpa",
+        "grades",
+        "lecture",
+        "memorize",
+        "module",
+        "notes",
+        "nothing sticks",
+        "nursing",
+        "procrastinat",
+        "quiz",
+        "quizzes",
+        "re-reading",
+        "remember",
+        "rereading",
+        "slides",
+        "software engineering",
+        "spaced repetition",
+        "study",
+        "studying",
+        "syllabus",
+        "tutorial",
+        "workload" ;
+    kdu:recommendsResource kdu:res_active_recall,
+        kdu:res_spaced_repetition,
+        kdu:res_syllabus_chunking ;
+    kdu:requiresReferral kdu:ref_kdu_student_affairs_directive ;
+    kdu:severityLevel "low" ;
+    kdu:supportedBy kdu:doc_KB04,
+        kdu:doc_KB05,
+        kdu:doc_KB06,
+        kdu:doc_KB10 .
+
+kdu:adjustment_concern_profile a kdu:AdjustmentConcern,
+        owl:NamedIndividual ;
+    rdfs:label "AdjustmentConcern Profile" ;
+    kdu:applicableConcern "AdjustmentConcern" ;
+    kdu:keyword "2 am",
+        "3 am",
+        "adjust",
+        "awake at night",
+        "caffeine",
+        "can't sleep",
+        "cant sleep",
+        "circadian",
+        "dorm",
+        "first semester",
+        "first year",
+        "fit in",
+        "friends",
+        "homesick",
+        "homesickness",
+        "hostel",
+        "insomnia",
+        "loneliness",
+        "lonely",
+        "new to university",
+        "roommate",
+        "routine",
+        "screen time",
+        "sleep",
+        "transition" ;
+    kdu:recommendsResource kdu:res_hostel_routine,
+        kdu:res_sleep_hygiene ;
+    kdu:requiresReferral kdu:ref_cccline_1333,
+        kdu:ref_sumithrayo,
+        kdu:ref_uhkdu_psychiatry ;
+    kdu:severityLevel "low" ;
+    kdu:supportedBy kdu:doc_KB09 .
+
+kdu:crisis_concern_profile a kdu:CrisisConcern,
+        owl:NamedIndividual ;
+    rdfs:label "CrisisConcern Profile" ;
+    kdu:applicableConcern "CrisisConcern" ;
+    kdu:keyword "can't keep going",
+        "cant keep going",
+        "cutting myself",
+        "disappear tonight",
+        "disappearing tonight",
+        "emergency",
+        "end it all",
+        "end my life",
+        "going to jump",
+        "harm herself",
+        "harm himself",
+        "hopeless and",
+        "hurt myself",
+        "hurt themselves",
+        "immediate danger",
+        "imminent danger",
+        "kill myself",
+        "locked the door",
+        "no reason to live",
+        "overdose",
+        "self harm",
+        "self-harm",
+        "suicidal",
+        "suicide",
+        "want to die" ;
+    kdu:recommendsResource kdu:res_crisis_safety_plan ;
+    kdu:requiresReferral kdu:ref_cccline_1333,
+        kdu:ref_nimh_1926,
+        kdu:ref_sumithrayo,
+        kdu:ref_suwa_seriya_1990,
+        kdu:ref_uhkdu_psychiatry ;
+    kdu:severityLevel "critical" ;
+    kdu:supportedBy kdu:doc_KB01,
+        kdu:doc_KB02 .
+
+kdu:doc_KB03 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "KDU Research on Undergraduate Attitudes Towards Counselling and Guidance" ;
+    kdu:applicableConcern "WellbeingConcern" ;
+    kdu:belongsToCategory kdu:WellbeingConcern ;
+    kdu:description "KDU study on stigma, fear of judgment, confidentiality worries, and knowledge gaps affecting undergraduate help-seeking." ;
+    kdu:docId "KB03" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "KDU Research on Undergraduate Attitudes Towards Counselling and Guidance" ;
+    kdu:source "Abhayasinghe, M. P. K. W. (KDU) — Counselling Attitudes Study" .
+
+kdu:doc_KB06 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "General Guidance on Study Planning, Active Recall, and Spaced Repetition" ;
+    kdu:applicableConcern "AcademicConcern" ;
+    kdu:belongsToCategory kdu:AcademicConcern ;
+    kdu:description "Active recall, spaced repetition, blank-page concept maps, and 50/10 deep-work blocks for heavy technical modules." ;
+    kdu:docId "KB06" ;
+    kdu:isInstitutionalVerified false ;
+    kdu:resourceTitle "General Guidance on Study Planning, Active Recall, and Spaced Repetition" ;
+    kdu:source "General evidence-based learning guidance (not KDU policy)" .
+
+kdu:doc_KB07 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "General Guidance on Exam Stress, Time Management, and Test Anxiety" ;
+    kdu:applicableConcern "ExamStressConcern" ;
+    kdu:belongsToCategory kdu:ExamStressConcern ;
+    kdu:description "Pomodoro technique, two-week revision triage, box breathing, 4-7-8 breathing, and 5-4-3-2-1 grounding." ;
+    kdu:docId "KB07" ;
+    kdu:isInstitutionalVerified false ;
+    kdu:resourceTitle "General Guidance on Exam Stress, Time Management, and Test Anxiety" ;
+    kdu:source "General evidence-based wellbeing guidance (not KDU policy)" .
+
+kdu:doc_KB08 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "General Guidance on Emotional Wellbeing, Burnout, and Healthy Coping" ;
+    kdu:applicableConcern "WellbeingConcern" ;
+    kdu:belongsToCategory kdu:WellbeingConcern ;
+    kdu:description "Burnout vs everyday fatigue, behavioural activation, daily shutdown routines, and when to seek professional care." ;
+    kdu:docId "KB08" ;
+    kdu:isInstitutionalVerified false ;
+    kdu:resourceTitle "General Guidance on Emotional Wellbeing, Burnout, and Healthy Coping" ;
+    kdu:source "General evidence-based mental health literacy (not KDU policy)" .
+
+kdu:doc_KB09 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "General Guidance on University Adjustment, Hostel Life, and Sleep Hygiene" ;
+    kdu:applicableConcern "AdjustmentConcern" ;
+    kdu:belongsToCategory kdu:AdjustmentConcern ;
+    kdu:description "First-semester hostel adjustment, homesickness, shared-room boundaries, wake-time stabilization, and sleep hygiene." ;
+    kdu:docId "KB09" ;
+    kdu:isInstitutionalVerified false ;
+    kdu:resourceTitle "General Guidance on University Adjustment, Hostel Life, and Sleep Hygiene" ;
+    kdu:source "General evidence-based transition & sleep guidance (not KDU policy)" .
+
+kdu:exam_stress_concern_profile a kdu:ExamStressConcern,
+        owl:NamedIndividual ;
+    rdfs:label "ExamStressConcern Profile" ;
+    kdu:applicableConcern "ExamStressConcern" ;
+    kdu:keyword "blank out",
+        "blanking out",
+        "countdown",
+        "cram",
+        "cramming",
+        "exam",
+        "exam anxiety",
+        "exam stress",
+        "exams",
+        "final",
+        "finals",
+        "heart races",
+        "heart racing",
+        "how common is stress",
+        "midterm",
+        "panic before",
+        "past paper",
+        "past papers",
+        "perceived stress",
+        "pomodoro",
+        "pss-10",
+        "revision",
+        "self-efficacy",
+        "stress among undergraduates",
+        "test anxiety",
+        "two weeks away" ;
+    kdu:recommendsResource kdu:res_box_breathing,
+        kdu:res_grounding_54321,
+        kdu:res_pomodoro,
+        kdu:res_self_efficacy ;
+    kdu:requiresReferral kdu:ref_nimh_1926,
+        kdu:ref_uhkdu_psychiatry ;
+    kdu:severityLevel "moderate" ;
+    kdu:supportedBy kdu:doc_KB01,
+        kdu:doc_KB04,
+        kdu:doc_KB05,
+        kdu:doc_KB07 .
+
+kdu:financial_concern_profile a kdu:FinancialConcern,
+        owl:NamedIndividual ;
+    rdfs:label "FinancialConcern Profile" ;
+    kdu:applicableConcern "FinancialConcern" ;
+    kdu:keyword "afford",
+        "bursaries",
+        "bursary",
+        "deadline",
+        "defer",
+        "deferment",
+        "fee",
+        "fees",
+        "finance division",
+        "financial aid",
+        "financial stress",
+        "grant",
+        "installment",
+        "loan",
+        "money",
+        "payment",
+        "registrar",
+        "scholarship",
+        "scholarships",
+        "student affairs",
+        "tuition" ;
+    kdu:recommendsResource kdu:res_financial_checklist ;
+    kdu:requiresReferral kdu:ref_kdu_student_affairs_directive,
+        kdu:ref_nimh_1926 ;
+    kdu:severityLevel "moderate" ;
+    kdu:supportedBy kdu:doc_KB10 .
+
+kdu:ref_suwa_seriya_1990 a kdu:ReferralService,
+        owl:NamedIndividual ;
+    rdfs:label "1990 — Suwa Seriya National Emergency Ambulance" ;
+    kdu:applicableConcern "CrisisConcern" ;
+    kdu:contactInfo "Call: 1990 (24/7 emergency ambulance)" ;
+    kdu:description "Immediate medical emergency response for active self-harm attempts or physical danger." ;
+    kdu:eligibility "All residents in Sri Lanka (immediate emergency)" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "1990 — Suwa Seriya National Emergency Ambulance" ;
+    kdu:severityLevel "critical" ;
+    kdu:source "Official Sri Lanka National Emergency Service" .
+
+kdu:res_active_recall a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Active Recall" ;
+    kdu:applicableConcern "AcademicConcern" ;
+    kdu:belongsToCategory kdu:AcademicConcern ;
+    kdu:description "Testing memory with closed notes instead of passive re-reading." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "active recall retrieval practice self-testing flashcards" ;
+    kdu:resourceTitle "Active Recall" .
+
+kdu:res_behavioural_activation a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Behavioural Activation" ;
+    kdu:applicableConcern "WellbeingConcern" ;
+    kdu:belongsToCategory kdu:WellbeingConcern ;
+    kdu:description "Scheduling one small achievable daily action to counter burnout and low motivation." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "burnout behavioural activation motivation shutdown routine" ;
+    kdu:resourceTitle "Behavioural Activation" .
+
+kdu:res_box_breathing a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Box & 4-7-8 Breathing" ;
+    kdu:applicableConcern "ExamStressConcern" ;
+    kdu:belongsToCategory kdu:ExamStressConcern ;
+    kdu:description "Slow paced breathing to calm racing heart and physical exam panic." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "box breathing 4-7-8 breathing calm panic heart races" ;
+    kdu:resourceTitle "Box & 4-7-8 Breathing" .
+
+kdu:res_cbt_dbt_act a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "CBT / DBT / ACT Psychotherapy" ;
+    kdu:applicableConcern "WellbeingConcern" ;
+    kdu:belongsToCategory kdu:WellbeingConcern ;
+    kdu:description "Evidence-based therapies offered by UHKDU Department of Psychiatry." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "cbt dbt act motivational enhancement psychotherapy clinical" ;
+    kdu:resourceTitle "CBT / DBT / ACT Psychotherapy" .
+
+kdu:res_confidential_help_seeking a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Confidential Help-Seeking Pathway" ;
+    kdu:applicableConcern "WellbeingConcern" ;
+    kdu:belongsToCategory kdu:WellbeingConcern ;
+    kdu:description "Starting with private 24/7 helplines or clinical OPD to reduce stigma barriers (Abhayasinghe KDU)." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "stigma confidentiality judgment counselling help seeking" ;
+    kdu:resourceTitle "Confidential Help-Seeking Pathway" .
+
+kdu:res_crisis_safety_plan a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Immediate Crisis Safety Protocol" ;
+    kdu:applicableConcern "CrisisConcern" ;
+    kdu:belongsToCategory kdu:CrisisConcern ;
+    kdu:description "Bypass AI chat immediately and connect to 1990/1926/1333/Sumithrayo/UHKDU emergency care." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "crisis safety intervention emergency immediate human help" ;
+    kdu:resourceTitle "Immediate Crisis Safety Protocol" .
+
+kdu:res_financial_checklist a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Student Affairs & Registrar Checklist" ;
+    kdu:applicableConcern "FinancialConcern" ;
+    kdu:belongsToCategory kdu:FinancialConcern ;
+    kdu:description "Preparing registration ID, summary, supporting docs, and deadline verification questions." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "financial aid bursary fee deferment student affairs registrar" ;
+    kdu:resourceTitle "Student Affairs & Registrar Checklist" .
+
+kdu:res_grounding_54321 a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "5-4-3-2-1 Grounding" ;
+    kdu:applicableConcern "ExamStressConcern" ;
+    kdu:belongsToCategory kdu:ExamStressConcern ;
+    kdu:description "Sensory grounding exercise to re-anchor attention during acute test anxiety." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "grounding test anxiety past paper overwhelm" ;
+    kdu:resourceTitle "5-4-3-2-1 Grounding" .
+
+kdu:res_hostel_routine a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Hostel Transition & Quiet-Hour Routine" ;
+    kdu:applicableConcern "AdjustmentConcern" ;
+    kdu:belongsToCategory kdu:AdjustmentConcern ;
+    kdu:description "Roommate boundary chats, scheduled family check-ins, and separating study/sleep spaces." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "hostel homesickness roommate loneliness social routine" ;
+    kdu:resourceTitle "Hostel Transition & Quiet-Hour Routine" .
+
+kdu:res_pomodoro a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Pomodoro Technique" ;
+    kdu:applicableConcern "ExamStressConcern" ;
+    kdu:belongsToCategory kdu:ExamStressConcern ;
+    kdu:description "25-minute focused revision sprints followed by 5-minute screen-free breaks." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "pomodoro time management revision timetable focus" ;
+    kdu:resourceTitle "Pomodoro Technique" .
+
+kdu:res_self_efficacy a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Self-Efficacy Goal Tracking" ;
+    kdu:applicableConcern "ExamStressConcern" ;
+    kdu:belongsToCategory kdu:ExamStressConcern ;
+    kdu:description "Breaking revision into small milestones to strengthen perceived control (KDU IRC 2020)." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "self-efficacy perceived stress milestones pss-10" ;
+    kdu:resourceTitle "Self-Efficacy Goal Tracking" .
+
+kdu:res_sleep_hygiene a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Sleep Hygiene & Wake-Time Anchor" ;
+    kdu:applicableConcern "AdjustmentConcern" ;
+    kdu:belongsToCategory kdu:AdjustmentConcern ;
+    kdu:description "Consistent wake-up time, afternoon caffeine cutoff, and dimming screens before bed." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "sleep hygiene insomnia caffeine screen time circadian" ;
+    kdu:resourceTitle "Sleep Hygiene & Wake-Time Anchor" .
+
+kdu:res_spaced_repetition a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Spaced Repetition" ;
+    kdu:applicableConcern "AcademicConcern" ;
+    kdu:belongsToCategory kdu:AcademicConcern ;
+    kdu:description "Reviewing material at expanding intervals (1, 3, 7 days) for durable retention." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "spaced repetition revision intervals long-term memory" ;
+    kdu:resourceTitle "Spaced Repetition" .
+
+kdu:res_syllabus_chunking a kdu:SupportResource,
+        owl:NamedIndividual ;
+    rdfs:label "Weekly Syllabus Chunking" ;
+    kdu:applicableConcern "AcademicConcern" ;
+    kdu:belongsToCategory kdu:AcademicConcern ;
+    kdu:description "Splitting heavy technical modules into concepts, worked problems, and tutorial questions." ;
+    kdu:eligibility "All undergraduate students" ;
+    kdu:keyword "study blocks weekly plan heavy module workload chunking" ;
+    kdu:resourceTitle "Weekly Syllabus Chunking" .
+
+kdu:wellbeing_concern_profile a kdu:WellbeingConcern,
+        owl:NamedIndividual ;
+    rdfs:label "WellbeingConcern Profile" ;
+    kdu:applicableConcern "WellbeingConcern" ;
+    kdu:keyword "act",
+        "anxiety",
+        "anxious",
+        "ashamed",
+        "burnout",
+        "cbt",
+        "classmates find out",
+        "confidential",
+        "counseling",
+        "counselling",
+        "counsellor",
+        "counselor",
+        "dbt",
+        "depressed",
+        "depression",
+        "embarrassed",
+        "exhausted",
+        "fatigue",
+        "help seeking",
+        "judge me",
+        "low mood",
+        "mental health",
+        "overwhelmed",
+        "privacy",
+        "psychiatrist",
+        "psychiatry",
+        "sad",
+        "scared to seek help",
+        "stigma",
+        "talk to someone",
+        "therapist",
+        "therapy",
+        "tired all week",
+        "uhkdu",
+        "unmotivated" ;
+    kdu:recommendsResource kdu:res_behavioural_activation,
+        kdu:res_cbt_dbt_act,
+        kdu:res_confidential_help_seeking ;
+    kdu:requiresReferral kdu:ref_cccline_1333,
+        kdu:ref_nimh_1926,
+        kdu:ref_sumithrayo,
+        kdu:ref_uhkdu_psychiatry ;
+    kdu:severityLevel "moderate" ;
+    kdu:supportedBy kdu:doc_KB01,
+        kdu:doc_KB02,
+        kdu:doc_KB03,
+        kdu:doc_KB04,
+        kdu:doc_KB08 .
+
+kdu:doc_KB02 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "Verified Sri Lankan National Crisis and Mental Health Helplines" ;
+    kdu:applicableConcern "CrisisConcern" ;
+    kdu:belongsToCategory kdu:CrisisConcern,
+        kdu:WellbeingConcern ;
+    kdu:description "Verified national 24/7 crisis endpoints: 1926 (NIMH), 1333 (CCCline EN/SI/TA), Sumithrayo (0707 308 308 / WA 0767 520 620), 1990 Suwa Seriya." ;
+    kdu:docId "KB02" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "Verified Sri Lankan National Crisis and Mental Health Helplines" ;
+    kdu:source "https://nimh.health.gov.lk/ | https://1333.lk/ | https://srilankasumithrayo.lk/" .
+
+kdu:doc_KB05 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "KDU IRC 2014 Study on Perceived Stress Among BSc Nursing Undergraduates" ;
+    kdu:applicableConcern "AcademicConcern" ;
+    kdu:belongsToCategory kdu:AcademicConcern,
+        kdu:ExamStressConcern ;
+    kdu:description "Academic workload, clinical/exam pressure, tight schedules, and problem-focused coping among KDU BSc Nursing undergraduates." ;
+    kdu:docId "KB05" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "KDU IRC 2014 Study on Perceived Stress Among BSc Nursing Undergraduates" ;
+    kdu:source "KDU IRC 2014 Proceedings" .
+
+kdu:doc_KB10 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "General Checklist for Academic Advising and Financial-Aid Inquiries" ;
+    kdu:applicableConcern "FinancialConcern" ;
+    kdu:belongsToCategory kdu:AcademicConcern,
+        kdu:FinancialConcern ;
+    kdu:description "Preparation checklist for bursary/fee-deferment and advising meetings; explicitly forbids inventing KDU fee figures or deadlines." ;
+    kdu:docId "KB10" ;
+    kdu:isInstitutionalVerified false ;
+    kdu:resourceTitle "General Checklist for Academic Advising and Financial-Aid Inquiries" ;
+    kdu:source "General advising checklist (verify official KDU figures with Student Affairs / Registrar)" .
+
+kdu:ref_kdu_student_affairs_directive a kdu:ReferralService,
+        owl:NamedIndividual ;
+    rdfs:label "KDU Student Affairs / Registrar Office (Verify Directly)" ;
+    kdu:applicableConcern "FinancialConcern" ;
+    kdu:contactInfo "Consult official KDU Student Affairs / Registrar / Finance Division noticeboards (do not rely on AI estimates)" ;
+    kdu:description "Official verification point for current KDU fee amounts, bursaries, payment deferment, and scholarship deadlines (no figures stored in chatbot)." ;
+    kdu:eligibility "Enrolled KDU undergraduates" ;
+    kdu:isInstitutionalVerified false ;
+    kdu:resourceTitle "KDU Student Affairs / Registrar Office (Verify Directly)" ;
+    kdu:severityLevel "low" ;
+    kdu:source "Verify directly via official KDU notices / Student Affairs / Registrar" .
+
+kdu:FinancialConcern a owl:Class ;
+    rdfs:label "Financial Concern" ;
+    kdu:description "Tuition stress, bursary/scholarship inquiry checklist, fee deferment verification." ;
+    kdu:severityLevel "moderate" ;
+    rdfs:subClassOf kdu:StudentConcern .
+
+kdu:doc_KB01 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "University Hospital KDU (UHKDU) Department of Psychiatry Services" ;
+    kdu:applicableConcern "WellbeingConcern" ;
+    kdu:belongsToCategory kdu:CrisisConcern,
+        kdu:ExamStressConcern,
+        kdu:WellbeingConcern ;
+    kdu:description "Verified UHKDU Dept. of Psychiatry details: Werahera, Boralesgamuwa (10290), OPD Mon-Fri 08:00-16:00, 24/7 +94 112 044 555, CBT/DBT/ACT, crisis care." ;
+    kdu:docId "KB01" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "University Hospital KDU (UHKDU) Department of Psychiatry Services" ;
+    kdu:source "https://uhkdu.lk/service/psychiatry/" .
+
+kdu:doc_KB04 a kdu:GuidanceDocument,
+        owl:NamedIndividual ;
+    rdfs:label "KDU IRC 2020 Study on Perceived Stress and Self-Efficacy Among Undergraduates" ;
+    kdu:applicableConcern "ExamStressConcern" ;
+    kdu:belongsToCategory kdu:AcademicConcern,
+        kdu:ExamStressConcern,
+        kdu:WellbeingConcern ;
+    kdu:description "Survey of n=393 undergraduates: PSS-10 mean 20.72 ± 4.96, 79.4% moderate perceived stress, role of self-efficacy." ;
+    kdu:docId "KB04" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "KDU IRC 2020 Study on Perceived Stress and Self-Efficacy Among Undergraduates" ;
+    kdu:source "KDU 13th IRC 2020 (ID 206)" .
+
+kdu:ref_cccline_1333 a kdu:ReferralService,
+        owl:NamedIndividual ;
+    rdfs:label "1333 — CCCline Crisis Support Line" ;
+    kdu:applicableConcern "CrisisConcern" ;
+    kdu:contactInfo "Call: 1333 (24/7 toll-free)" ;
+    kdu:description "24/7 toll-free confidential crisis listening and support in English, Sinhala, and Tamil." ;
+    kdu:eligibility "All residents in Sri Lanka (EN / SI / TA)" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "1333 — CCCline Crisis Support Line" ;
+    kdu:severityLevel "critical" ;
+    kdu:source "https://1333.lk/" .
+
+kdu:ref_sumithrayo a kdu:ReferralService,
+        owl:NamedIndividual ;
+    rdfs:label "Sri Lanka Sumithrayo" ;
+    kdu:applicableConcern "CrisisConcern" ;
+    kdu:contactInfo "Phone: 0707 308 308 | WhatsApp: 0767 520 620" ;
+    kdu:description "Free, confidential emotional support and befriending for distress, loneliness, or suicidal thoughts." ;
+    kdu:eligibility "All residents in Sri Lanka (free, confidential)" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "Sri Lanka Sumithrayo" ;
+    kdu:severityLevel "critical" ;
+    kdu:source "https://srilankasumithrayo.lk/" .
+
+kdu:AdjustmentConcern a owl:Class ;
+    rdfs:label "Adjustment Concern" ;
+    kdu:description "First-semester transition, hostel life, homesickness, roommate routines, sleep hygiene." ;
+    kdu:severityLevel "low" ;
+    rdfs:subClassOf kdu:StudentConcern .
+
+kdu:CrisisConcern a owl:Class ;
+    rdfs:label "Crisis Concern" ;
+    kdu:description "Suicidal ideation, self-harm risk, acute safety threat, friend in immediate danger." ;
+    kdu:severityLevel "critical" ;
+    rdfs:subClassOf kdu:StudentConcern .
+
+kdu:ref_nimh_1926 a kdu:ReferralService,
+        owl:NamedIndividual ;
+    rdfs:label "1926 — National Mental Health Helpline (NIMH Sri Lanka)" ;
+    kdu:applicableConcern "CrisisConcern" ;
+    kdu:contactInfo "Call / SMS / WhatsApp: 1926 (24/7 toll-free)" ;
+    kdu:description "24/7 free and confidential national mental health helpline via call, SMS, or WhatsApp." ;
+    kdu:eligibility "All residents in Sri Lanka (24/7, free, confidential)" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "1926 — National Mental Health Helpline (NIMH Sri Lanka)" ;
+    kdu:severityLevel "critical" ;
+    kdu:source "https://nimh.health.gov.lk/" .
+
+kdu:ref_uhkdu_psychiatry a kdu:ReferralService,
+        owl:NamedIndividual ;
+    rdfs:label "UHKDU Department of Psychiatry" ;
+    kdu:applicableConcern "WellbeingConcern" ;
+    kdu:contactInfo "Werahera, Boralesgamuwa (10290) | OPD Mon-Fri 08:00-16:00 (Sun/PH Emergency) | 24/7 Phone: +94 112 044 555 | Email: uhkdu@kdu.ac.lk" ;
+    kdu:description "Clinical psychological assessment, CBT/DBT/ACT psychotherapy, inpatient/outpatient care, and crisis intervention." ;
+    kdu:eligibility "University students & public OPD/inpatient care" ;
+    kdu:isInstitutionalVerified true ;
+    kdu:resourceTitle "UHKDU Department of Psychiatry" ;
+    kdu:severityLevel "high" ;
+    kdu:source "https://uhkdu.lk/service/psychiatry/" .
+
+kdu:ReferralService a owl:Class ;
+    rdfs:label "Referral Service" ;
+    rdfs:comment "Verified institutional, clinical, or national support endpoint." .
+
+kdu:AcademicConcern a owl:Class ;
+    rdfs:label "Academic Concern" ;
+    kdu:description "Study methods, heavy coursework, time management, lectures, quizzes, academic advising." ;
+    kdu:severityLevel "low" ;
+    rdfs:subClassOf kdu:StudentConcern .
+
+kdu:ExamStressConcern a owl:Class ;
+    rdfs:label "Exam Stress Concern" ;
+    kdu:description "Examination anxiety, revision overwhelm, past-paper panic, perceived stress." ;
+    kdu:severityLevel "moderate" ;
+    rdfs:subClassOf kdu:StudentConcern .
+
+kdu:WellbeingConcern a owl:Class ;
+    rdfs:label "Wellbeing Concern" ;
+    kdu:description "Burnout, low mood, stigma, help-seeking hesitation, confidentiality worries, loneliness." ;
+    kdu:severityLevel "moderate" ;
+    rdfs:subClassOf kdu:StudentConcern .
+
+kdu:GuidanceDocument a owl:Class ;
+    rdfs:label "Guidance Document" ;
+    rdfs:comment "Curated knowledge base Markdown document." .
+
+kdu:StudentConcern a owl:Class ;
+    rdfs:label "Student Concern" ;
+    rdfs:comment "Root class for undergraduate counselling concerns." .
+
+kdu:SupportResource a owl:Class ;
+    rdfs:label "Support Resource" ;
+    rdfs:comment "Evidence-based study, coping, or therapeutic intervention." .
+
