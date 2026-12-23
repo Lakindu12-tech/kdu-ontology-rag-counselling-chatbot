@@ -20,4 +20,4 @@ The National Institute of Mental Health (NIMH) operates **1926**, Sri Lanka's na
 **Sri Lanka Sumithrayo** offers free, confidential emotional support and befriending services for individuals feeling overwhelmed, distressed, or suicidal. Verified contact numbers are **0707 308 308** (phone) and **0767 520 620** (WhatsApp). Reference: https://srilankasumithrayo.lk/. Reaching out early to a human listener can reduce isolation and help connect a student with ongoing support.
 
 ## When to Escalate Immediately
-Escalate immediately to 1990, 1926, 1333, Sumithrayo, or UHKDU Department of Psychiatry (+94 112 044 555) whenever a query mentions suicidal ideation, hopelessness about staying alive, self-harm plans, a friend in immediate danger, or inability to maintain personal safety.
+Escalate immediately to **1990**, **1926**, **1333**, **Sumithrayo**, or a hospital psychiatric emergency unit (such as **UHKDU Department of Psychiatry**, `+94 112 044 555`) whenever a query mentions suicidal ideation, hopelessness about staying alive, self-harm plans, a friend in immediate danger, or inability to maintain personal safety.

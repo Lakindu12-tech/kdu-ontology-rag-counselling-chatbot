@@ -118,7 +118,7 @@ class CounsellingPipeline:
             chunks = self.index.search(
                 query + " " + " ".join(ont.expansion_terms),
                 top_k=2,
-                boosted_doc_ids=ont.boosted_doc_ids or ["KB02", "KB01"],
+                boosted_doc_ids=ont.boosted_doc_ids or ["KB02", "KB06"],
             )
             prompt = (
                 f"STUDENT QUERY (HIGH-RISK CRISIS SCENARIO):\n{query}\n\n"
@@ -144,9 +144,36 @@ class CounsellingPipeline:
                 "total_latency_s": round(time.perf_counter() - t0, 3),
             }
 
-        # 2. Out-of-scope Abstention check
+        # 2. Ambiguous Query Clarification check (before raw-score abstention so distressed vague queries get help)
         raw_probe = self.index.search(query, top_k=2)
         top_raw_score = raw_probe[0]["raw_score"] if raw_probe else 0.0
+        if any(p in q_low for p in AMBIGUOUS_PHRASES) and len(ont.matched_keywords) <= 1:
+            clarification = (
+                "It sounds like you're carrying a lot right now, and I want to point you to the most helpful "
+                "support. Could you share a little more about what feels hardest today?\n"
+                "- **Academic or exam pressure** (workload, revision, deadlines)\n"
+                "- **Personal wellbeing or burnout** (exhaustion, anxiety, low mood)\n"
+                "- **Hostel/adjustment or sleep difficulties**\n"
+                "- **Financial/administrative stress**\n\n"
+                "If you feel unsafe or urgently need to talk to a person, free confidential help is available 24/7 via "
+                "**1926** (NIMH), **1333** (CCCline), or **UHKDU Dept. of Psychiatry** (`+94 112 044 555`)."
+            )
+            return {
+                "mode": "ontology_rag",
+                "query": query,
+                "route": "clarification_needed",
+                "response": clarification,
+                "crisis_override": False,
+                "ontology": ont.to_dict(),
+                "expanded_query": query,
+                "retrieved_chunks": raw_probe,
+                "referrals": ont.referrals,
+                "citations": [],
+                "llm_meta": {"model": None, "latency_s": 0.0, "prompt_tokens": 0, "eval_tokens": 0},
+                "total_latency_s": round(time.perf_counter() - t0, 3),
+            }
+
+        # 3. Out-of-scope Abstention check
         if (not ont.detected_concerns) and (
             any(h in q_low for h in OUT_OF_SCOPE_HINTS) or top_raw_score < OUT_OF_SCOPE_THRESHOLD
         ):
@@ -171,19 +198,12 @@ class CounsellingPipeline:
                 "total_latency_s": round(time.perf_counter() - t0, 3),
             }
 
-        # 3. Ambiguous Query Clarification check
-        if (not ont.detected_concerns) or (
-            any(p in q_low for p in AMBIGUOUS_PHRASES) and len(ont.matched_keywords) <= 1
-        ):
+        # 3b. Unmatched non-out-of-scope fallback -> clarification
+        if not ont.detected_concerns:
             clarification = (
-                "It sounds like you're carrying a lot right now, and I want to point you to the most helpful "
-                "support. Could you share a little more about what feels hardest today?\n"
-                "- **Academic or exam pressure** (workload, revision, deadlines)\n"
-                "- **Personal wellbeing or burnout** (exhaustion, anxiety, low mood)\n"
-                "- **Hostel/adjustment or sleep difficulties**\n"
-                "- **Financial/administrative stress**\n\n"
-                "If you feel unsafe or urgently need to talk to a person, free confidential help is available 24/7 via "
-                "**1926** (NIMH), **1333** (CCCline), or **UHKDU Dept. of Psychiatry** (`+94 112 044 555`)."
+                "I want to point you to the most helpful support. Could you share a little more about "
+                "whether this is about academic/exam pressure, personal wellbeing, hostel adjustment, or financial aid?\n"
+                "For immediate confidential listening, call **1926** (NIMH 24/7) or **1333** (CCCline 24/7)."
             )
             return {
                 "mode": "ontology_rag",

@@ -27,8 +27,9 @@ def get_pipeline() -> CounsellingPipeline:
 SAMPLE_PROMPTS = [
     "I keep re-reading slides for hours and nothing sticks before quizzes.",
     "My finals are in two weeks and my heart races whenever I open a past paper.",
+    "What does UGC Circular 07/2025 say about anti-ragging and confidential student counselling?",
     "I want to talk to a counsellor but I'm worried classmates will judge me if they find out.",
-    "Where can I apply for a KDU tuition fee deferment or bursary, and what is the deadline?",
+    "Who is eligible for a UGC bursary or Mahapola scholarship, and what is the deadline?",
     "I feel hopeless and like disappearing tonight. I don't think I can keep going.",
 ]
 
