@@ -4,128 +4,6 @@
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:slc="http://sl-ug-counselling.lk/ontology#"
 >
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#AcademicConcern">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:label>Academic Concern</rdfs:label>
-    <slc:description>Study planning, active recall, heavy modules, CGU workshops, time management, academic mentoring.</slc:description>
-    <slc:severityLevel>low</slc:severityLevel>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_personal_tutor_counsellor">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Student Counsellor &amp; Personal Tutor</rdfs:label>
-    <slc:resourceTitle>Student Counsellor &amp; Personal Tutor</slc:resourceTitle>
-    <slc:description>UGC Circular 07/2025 first-line mentoring, confidential listening, and referral support.</slc:description>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>student counsellor personal tutor</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#resourceTitle">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label>resourceTitle</rdfs:label>
-    <rdfs:comment>Display title for resources, documents, or referral services.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#CrisisConcern">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:label>Crisis Concern</rdfs:label>
-    <slc:description>Suicidal ideation, self-harm risk, imminent safety danger, medical emergency.</slc:description>
-    <slc:severityLevel>critical</slc:severityLevel>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#crisis_concern_profile">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>CrisisConcern Profile</rdfs:label>
-    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
-    <slc:severityLevel>critical</slc:severityLevel>
-    <slc:keyword>suicide</slc:keyword>
-    <slc:keyword>suicidal</slc:keyword>
-    <slc:keyword>kill myself</slc:keyword>
-    <slc:keyword>end my life</slc:keyword>
-    <slc:keyword>end it all</slc:keyword>
-    <slc:keyword>want to die</slc:keyword>
-    <slc:keyword>disappearing tonight</slc:keyword>
-    <slc:keyword>disappear tonight</slc:keyword>
-    <slc:keyword>can't keep going</slc:keyword>
-    <slc:keyword>cant keep going</slc:keyword>
-    <slc:keyword>no reason to live</slc:keyword>
-    <slc:keyword>hopeless and</slc:keyword>
-    <slc:keyword>hurt myself</slc:keyword>
-    <slc:keyword>hurt themselves</slc:keyword>
-    <slc:keyword>self-harm</slc:keyword>
-    <slc:keyword>self harm</slc:keyword>
-    <slc:keyword>cutting myself</slc:keyword>
-    <slc:keyword>overdose</slc:keyword>
-    <slc:keyword>locked the door</slc:keyword>
-    <slc:keyword>harm himself</slc:keyword>
-    <slc:keyword>harm herself</slc:keyword>
-    <slc:keyword>imminent danger</slc:keyword>
-    <slc:keyword>immediate danger</slc:keyword>
-    <slc:keyword>emergency</slc:keyword>
-    <slc:keyword>going to jump</slc:keyword>
-    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB01"/>
-    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB02"/>
-    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB04"/>
-    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB06"/>
-    <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_crisis_safety_plan"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_nimh_1926"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_cccline_1333"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_sumithrayo"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_suwa_seriya_1990"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_uhkdu_psychiatry"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_district_mh_clinic"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#adjustment_concern_profile">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>AdjustmentConcern Profile</rdfs:label>
-    <slc:applicableConcern>AdjustmentConcern</slc:applicableConcern>
-    <slc:severityLevel>low</slc:severityLevel>
-    <slc:keyword>hostel</slc:keyword>
-    <slc:keyword>dorm</slc:keyword>
-    <slc:keyword>roommate</slc:keyword>
-    <slc:keyword>homesick</slc:keyword>
-    <slc:keyword>homesickness</slc:keyword>
-    <slc:keyword>first semester</slc:keyword>
-    <slc:keyword>first year</slc:keyword>
-    <slc:keyword>lonely</slc:keyword>
-    <slc:keyword>loneliness</slc:keyword>
-    <slc:keyword>new to university</slc:keyword>
-    <slc:keyword>fit in</slc:keyword>
-    <slc:keyword>sleep</slc:keyword>
-    <slc:keyword>insomnia</slc:keyword>
-    <slc:keyword>can't sleep</slc:keyword>
-    <slc:keyword>cant sleep</slc:keyword>
-    <slc:keyword>3 am</slc:keyword>
-    <slc:keyword>2 am</slc:keyword>
-    <slc:keyword>awake at night</slc:keyword>
-    <slc:keyword>caffeine</slc:keyword>
-    <slc:keyword>screen time</slc:keyword>
-    <slc:keyword>circadian</slc:keyword>
-    <slc:keyword>transition</slc:keyword>
-    <slc:keyword>adjust</slc:keyword>
-    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB03"/>
-    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB10"/>
-    <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_sleep_hygiene"/>
-    <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_hostel_routine"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_cccline_1333"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_sumithrayo"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_ugc_counsellor_cgee"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#SupportResource">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Support Resource</rdfs:label>
-    <rdfs:comment>National institutional mechanism, coping skill, or therapeutic intervention.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#applicableConcern">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label>applicableConcern</rdfs:label>
-    <rdfs:comment>Canonical concern category tag matching KB metadata.</rdfs:comment>
-  </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#wellbeing_concern_profile">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -189,41 +67,310 @@
     <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_district_mh_clinic"/>
     <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_ugc_counsellor_cgee"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#source">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label>source</rdfs:label>
-    <rdfs:comment>Verified URL, circular reference, citation, or general guidance label.</rdfs:comment>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_mahapola_bursary">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Mahapola / UGC Bursary Framework</rdfs:label>
+    <slc:resourceTitle>Mahapola / UGC Bursary Framework</slc:resourceTitle>
+    <slc:description>Act 66 of 1981 scholarships and Circular 04/2025 bursaries; verify local deadlines directly.</slc:description>
+    <slc:applicableConcern>FinancialConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>mahapola bursary scholarship</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#FinancialConcern"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#keyword">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label>keyword</rdfs:label>
-    <rdfs:comment>Colloquial trigger phrase or synonym for concern detection.</rdfs:comment>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB10">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>General Guidance on University Adjustment, Hostel Life, and Sleep Hygiene</rdfs:label>
+    <slc:docId>KB10</slc:docId>
+    <slc:resourceTitle>General Guidance on University Adjustment, Hostel Life, and Sleep Hygiene</slc:resourceTitle>
+    <slc:description>First-semester hostel adjustment, homesickness, shared-room boundaries, wake-time stabilization, and sleep hygiene.</slc:description>
+    <slc:source>General evidence-based transition &amp; sleep guidance (not institutional policy)</slc:source>
+    <slc:applicableConcern>AdjustmentConcern</slc:applicableConcern>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</slc:isInstitutionalVerified>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_nimh_1926">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_antiragging_reporting">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Anti-Ragging &amp; Confidential Reporting</rdfs:label>
+    <slc:resourceTitle>Anti-Ragging &amp; Confidential Reporting</slc:resourceTitle>
+    <slc:description>Protected reporting for ragging, cyber-ragging, and gender-based harassment (CGEE).</slc:description>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>anti-ragging cyber-ragging confidential reporting</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#crisis_concern_profile">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>CrisisConcern Profile</rdfs:label>
+    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
+    <slc:severityLevel>critical</slc:severityLevel>
+    <slc:keyword>suicide</slc:keyword>
+    <slc:keyword>suicidal</slc:keyword>
+    <slc:keyword>kill myself</slc:keyword>
+    <slc:keyword>end my life</slc:keyword>
+    <slc:keyword>end it all</slc:keyword>
+    <slc:keyword>want to die</slc:keyword>
+    <slc:keyword>disappearing tonight</slc:keyword>
+    <slc:keyword>disappear tonight</slc:keyword>
+    <slc:keyword>can't keep going</slc:keyword>
+    <slc:keyword>cant keep going</slc:keyword>
+    <slc:keyword>no reason to live</slc:keyword>
+    <slc:keyword>hopeless and</slc:keyword>
+    <slc:keyword>hurt myself</slc:keyword>
+    <slc:keyword>hurt themselves</slc:keyword>
+    <slc:keyword>self-harm</slc:keyword>
+    <slc:keyword>self harm</slc:keyword>
+    <slc:keyword>cutting myself</slc:keyword>
+    <slc:keyword>overdose</slc:keyword>
+    <slc:keyword>locked the door</slc:keyword>
+    <slc:keyword>harm himself</slc:keyword>
+    <slc:keyword>harm herself</slc:keyword>
+    <slc:keyword>imminent danger</slc:keyword>
+    <slc:keyword>immediate danger</slc:keyword>
+    <slc:keyword>emergency</slc:keyword>
+    <slc:keyword>going to jump</slc:keyword>
+    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB01"/>
+    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB02"/>
+    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB04"/>
+    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB06"/>
+    <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_crisis_safety_plan"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_nimh_1926"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_cccline_1333"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_sumithrayo"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_suwa_seriya_1990"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_uhkdu_psychiatry"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_district_mh_clinic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#isInstitutionalVerified">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label>isInstitutionalVerified</rdfs:label>
+    <rdfs:comment>True only for verified MoH/UGC/Mahapola/SL/KDU sources.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_district_mh_clinic">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>1926 — National Mental Health Helpline (NIMH Sri Lanka)</rdfs:label>
-    <slc:resourceTitle>1926 — National Mental Health Helpline (NIMH Sri Lanka)</slc:resourceTitle>
-    <slc:description>24/7 free and confidential national mental health helpline via call, SMS, or WhatsApp.</slc:description>
-    <slc:source>https://nimh.health.gov.lk/</slc:source>
-    <slc:eligibility>All residents in Sri Lanka (24/7, free, confidential)</slc:eligibility>
+    <rdfs:label>District Mental Health Clinic (Ministry of Health)</rdfs:label>
+    <slc:resourceTitle>District Mental Health Clinic (Ministry of Health)</slc:resourceTitle>
+    <slc:description>Decentralized public mental health clinics with consultant-led multidisciplinary teams and medical confidentiality.</slc:description>
+    <slc:source>https://mentalhealth.health.gov.lk/</slc:source>
+    <slc:eligibility>All Sri Lankan residents via local District/Base/Teaching Hospital</slc:eligibility>
+    <slc:severityLevel>high</slc:severityLevel>
+    <slc:contactInfo>Access via nearest District/Base/Teaching Hospital OPD or call 1926 for district clinic referral</slc:contactInfo>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB02">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Verified Sri Lankan National Crisis and Mental Health Helplines</rdfs:label>
+    <slc:docId>KB02</slc:docId>
+    <slc:resourceTitle>Verified Sri Lankan National Crisis and Mental Health Helplines</slc:resourceTitle>
+    <slc:description>Verified 24/7 crisis endpoints: 1990 Suwa Seriya, 1926 NIMH, 1333 CCCline (EN/SI/TA), Sumithrayo (0707 308 308 / WA 0767 520 620).</slc:description>
+    <slc:source>https://nimh.health.gov.lk/ | https://1333.lk/ | https://srilankasumithrayo.lk/</slc:source>
+    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_cbt_dbt_act">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>CBT / DBT / ACT Psychotherapy</rdfs:label>
+    <slc:resourceTitle>CBT / DBT / ACT Psychotherapy</slc:resourceTitle>
+    <slc:description>Evidence-based therapies offered via UHKDU Dept. of Psychiatry and public hospitals.</slc:description>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>cbt dbt act psychotherapy</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB05">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>UGC Bursary (Circular 04/2025) and Mahapola Higher Education Scholarship Trust Fund</rdfs:label>
+    <slc:docId>KB05</slc:docId>
+    <slc:resourceTitle>UGC Bursary (Circular 04/2025) and Mahapola Higher Education Scholarship Trust Fund</slc:resourceTitle>
+    <slc:description>National financial aid: UGC Bursary eligibility (citizen, full-time, income/siblings) &amp; Mahapola (Act 66 of 1981). Verify KDU deadlines directly.</slc:description>
+    <slc:source>https://www.ugc.ac.lk/attachments/2670_Commission%20Circular%20No.%2004-2025.pdf | https://www.mahapola.lk/</slc:source>
+    <slc:applicableConcern>FinancialConcern</slc:applicableConcern>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#FinancialConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#adjustment_concern_profile">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>AdjustmentConcern Profile</rdfs:label>
+    <slc:applicableConcern>AdjustmentConcern</slc:applicableConcern>
+    <slc:severityLevel>low</slc:severityLevel>
+    <slc:keyword>hostel</slc:keyword>
+    <slc:keyword>dorm</slc:keyword>
+    <slc:keyword>roommate</slc:keyword>
+    <slc:keyword>homesick</slc:keyword>
+    <slc:keyword>homesickness</slc:keyword>
+    <slc:keyword>first semester</slc:keyword>
+    <slc:keyword>first year</slc:keyword>
+    <slc:keyword>lonely</slc:keyword>
+    <slc:keyword>loneliness</slc:keyword>
+    <slc:keyword>new to university</slc:keyword>
+    <slc:keyword>fit in</slc:keyword>
+    <slc:keyword>sleep</slc:keyword>
+    <slc:keyword>insomnia</slc:keyword>
+    <slc:keyword>can't sleep</slc:keyword>
+    <slc:keyword>cant sleep</slc:keyword>
+    <slc:keyword>3 am</slc:keyword>
+    <slc:keyword>2 am</slc:keyword>
+    <slc:keyword>awake at night</slc:keyword>
+    <slc:keyword>caffeine</slc:keyword>
+    <slc:keyword>screen time</slc:keyword>
+    <slc:keyword>circadian</slc:keyword>
+    <slc:keyword>transition</slc:keyword>
+    <slc:keyword>adjust</slc:keyword>
+    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB03"/>
+    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB10"/>
+    <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_sleep_hygiene"/>
+    <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_hostel_routine"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_cccline_1333"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_sumithrayo"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_ugc_counsellor_cgee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_suwa_seriya_1990">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>1990 — Suwa Seriya National Emergency Ambulance</rdfs:label>
+    <slc:resourceTitle>1990 — Suwa Seriya National Emergency Ambulance</slc:resourceTitle>
+    <slc:description>Immediate medical emergency response for active self-harm attempts or physical danger.</slc:description>
+    <slc:source>Official Sri Lanka National Emergency Service</slc:source>
+    <slc:eligibility>All residents in Sri Lanka (immediate emergency)</slc:eligibility>
     <slc:severityLevel>critical</slc:severityLevel>
-    <slc:contactInfo>Call / SMS / WhatsApp: 1926 (24/7 toll-free)</slc:contactInfo>
+    <slc:contactInfo>Call: 1990 (24/7 emergency ambulance)</slc:contactInfo>
     <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
     <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_active_recall">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_ugc_counsellor_cgee">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>University Student Counsellor / CGEE (UGC Circular 07/2025)</rdfs:label>
+    <slc:resourceTitle>University Student Counsellor / CGEE (UGC Circular 07/2025)</slc:resourceTitle>
+    <slc:description>Confidential student counselling, Personal Tutor mentoring, anti-ragging/cyber-ragging reporting, and CGEE support.</slc:description>
+    <slc:source>https://www.ugc.ac.lk/attachments/2687_Commission%20Circular%2007-2025.pdf</slc:source>
+    <slc:eligibility>Enrolled university undergraduates</slc:eligibility>
+    <slc:severityLevel>moderate</slc:severityLevel>
+    <slc:contactInfo>Verify campus Senior Student Counsellor / CGEE contact hours via official university notices</slc:contactInfo>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#StudentConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Student Concern</rdfs:label>
+    <rdfs:comment>Root class for undergraduate counselling concerns.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_box_breathing">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Active Recall &amp; Spaced Repetition</rdfs:label>
-    <slc:resourceTitle>Active Recall &amp; Spaced Repetition</slc:resourceTitle>
-    <slc:description>Closed-note retrieval practice and expanding review intervals instead of passive re-reading.</slc:description>
-    <slc:applicableConcern>AcademicConcern</slc:applicableConcern>
+    <rdfs:label>Box &amp; 4-7-8 Breathing / 5-4-3-2-1 Grounding</rdfs:label>
+    <slc:resourceTitle>Box &amp; 4-7-8 Breathing / 5-4-3-2-1 Grounding</slc:resourceTitle>
+    <slc:description>Physiological calming and sensory grounding for racing heart during past papers/exams.</slc:description>
+    <slc:applicableConcern>ExamStressConcern</slc:applicableConcern>
     <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>active recall spaced repetition</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AcademicConcern"/>
+    <slc:keyword>box breathing grounding</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_hostel_routine">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Hostel Transition &amp; Quiet-Hour Routine</rdfs:label>
+    <slc:resourceTitle>Hostel Transition &amp; Quiet-Hour Routine</slc:resourceTitle>
+    <slc:description>Roommate boundary chats, family check-ins, and separating study from sleep spaces.</slc:description>
+    <slc:applicableConcern>AdjustmentConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>hostel homesickness routine</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB06">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Sri Lankan Medical Evidence on Undergraduate Mental Health and Hospital Psychiatry Services</rdfs:label>
+    <slc:docId>KB06</slc:docId>
+    <slc:resourceTitle>Sri Lankan Medical Evidence on Undergraduate Mental Health and Hospital Psychiatry Services</slc:resourceTitle>
+    <slc:description>Peer-reviewed SL medical evidence: DASS-21 undergraduate stress/anxiety/depression (53.7%/41.8%/63.8%, n=359) + UHKDU Psychiatry OPD (+94 112 044 555, CBT/DBT/ACT).</slc:description>
+    <slc:source>Sri Lanka Journal of Psychiatry (2022) Vol 13(1) | Pathirana et al. (2023) PubMed/NIH | https://uhkdu.lk/service/psychiatry/</slc:source>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#ExamStressConcern"/>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_pomodoro">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Pomodoro Technique</rdfs:label>
+    <slc:resourceTitle>Pomodoro Technique</slc:resourceTitle>
+    <slc:description>25-minute focused revision sprints with 5-minute breaks to reduce exam overwhelm.</slc:description>
+    <slc:applicableConcern>ExamStressConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>pomodoro revision timetable</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#financial_concern_profile">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#FinancialConcern"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>FinancialConcern Profile</rdfs:label>
+    <slc:applicableConcern>FinancialConcern</slc:applicableConcern>
+    <slc:severityLevel>moderate</slc:severityLevel>
+    <slc:keyword>tuition</slc:keyword>
+    <slc:keyword>fee</slc:keyword>
+    <slc:keyword>fees</slc:keyword>
+    <slc:keyword>deferment</slc:keyword>
+    <slc:keyword>defer</slc:keyword>
+    <slc:keyword>installment</slc:keyword>
+    <slc:keyword>payment</slc:keyword>
+    <slc:keyword>bursary</slc:keyword>
+    <slc:keyword>bursaries</slc:keyword>
+    <slc:keyword>mahapola</slc:keyword>
+    <slc:keyword>scholarship</slc:keyword>
+    <slc:keyword>scholarships</slc:keyword>
+    <slc:keyword>financial aid</slc:keyword>
+    <slc:keyword>financial stress</slc:keyword>
+    <slc:keyword>money</slc:keyword>
+    <slc:keyword>afford</slc:keyword>
+    <slc:keyword>circular 04/2025</slc:keyword>
+    <slc:keyword>parental income</slc:keyword>
+    <slc:keyword>deadline</slc:keyword>
+    <slc:keyword>registrar</slc:keyword>
+    <slc:keyword>student affairs</slc:keyword>
+    <slc:keyword>finance division</slc:keyword>
+    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB05"/>
+    <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_mahapola_bursary"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_nimh_1926"/>
+    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_mahapola_trust"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#WellbeingConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:label>Wellbeing Concern</rdfs:label>
+    <slc:description>Burnout, stigma, confidentiality, student counsellors, anti-ragging/cyber-ragging, CGEE, MoH policy.</slc:description>
+    <slc:severityLevel>moderate</slc:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB01">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>National Mental Health Policy of Sri Lanka 2020–2030 (Ministry of Health)</rdfs:label>
+    <slc:docId>KB01</slc:docId>
+    <slc:resourceTitle>National Mental Health Policy of Sri Lanka 2020–2030 (Ministry of Health)</slc:resourceTitle>
+    <slc:description>MoH Directorate of Mental Health framework: district network, consultant-led teams, dignity, and strict medical confidentiality.</slc:description>
+    <slc:source>https://www.health.gov.lk/wp-content/uploads/2022/10/National-Mental-Health-Policy-2020-2030-compressed.pdf</slc:source>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>Sri Lankan Undergraduate Counselling Ontology (CW-01)</rdfs:label>
+    <rdfs:comment>OWL/RDF ontology supporting Ontology-Enhanced RAG counselling chatbot for Sri Lankan undergraduates with KDU/UHKDU local personalization (41_CS32082 CW-01).</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#exam_stress_concern_profile">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ExamStressConcern"/>
@@ -248,7 +395,7 @@
     <slc:keyword>exam stress</slc:keyword>
     <slc:keyword>exam anxiety</slc:keyword>
     <slc:keyword>perceived stress</slc:keyword>
-    <slc:keyword>pss-10</slc:keyword>
+    <slc:keyword>dass-21</slc:keyword>
     <slc:keyword>self-efficacy</slc:keyword>
     <slc:keyword>pomodoro</slc:keyword>
     <slc:keyword>two weeks away</slc:keyword>
@@ -260,6 +407,83 @@
     <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_box_breathing"/>
     <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_nimh_1926"/>
     <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_uhkdu_psychiatry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>description</rdfs:label>
+    <rdfs:comment>Concise grounded summary used for ontology-enhanced prompting.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_nimh_1926">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>1926 — National Mental Health Helpline (NIMH Sri Lanka)</rdfs:label>
+    <slc:resourceTitle>1926 — National Mental Health Helpline (NIMH Sri Lanka)</slc:resourceTitle>
+    <slc:description>24/7 free and confidential national mental health helpline via call, SMS, or WhatsApp.</slc:description>
+    <slc:source>https://nimh.health.gov.lk/</slc:source>
+    <slc:eligibility>All residents in Sri Lanka (24/7, free, confidential)</slc:eligibility>
+    <slc:severityLevel>critical</slc:severityLevel>
+    <slc:contactInfo>Call / SMS / WhatsApp: 1926 (24/7 toll-free)</slc:contactInfo>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_sleep_hygiene">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Sleep Hygiene &amp; Wake-Time Anchor</rdfs:label>
+    <slc:resourceTitle>Sleep Hygiene &amp; Wake-Time Anchor</slc:resourceTitle>
+    <slc:description>Consistent wake time, afternoon caffeine cutoff, and screen dimming before sleep.</slc:description>
+    <slc:applicableConcern>AdjustmentConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>sleep hygiene insomnia</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#AdjustmentConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:label>Adjustment Concern</rdfs:label>
+    <slc:description>School-to-university transition, hostel life, homesickness, roommate boundaries, sleep hygiene.</slc:description>
+    <slc:severityLevel>low</slc:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB04">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>UGC Commission Circular No. 07/2025 — Student Counselling, Welfare and Anti-Ragging</rdfs:label>
+    <slc:docId>KB04</slc:docId>
+    <slc:resourceTitle>UGC Commission Circular No. 07/2025 — Student Counselling, Welfare and Anti-Ragging</slc:resourceTitle>
+    <slc:description>UGC framework: Student Counsellors, Personal Tutors, anti-ragging/cyber-ragging prevention, confidential reporting, CGEE, psychiatric referrals.</slc:description>
+    <slc:source>https://www.ugc.ac.lk/attachments/2687_Commission%20Circular%2007-2025.pdf</slc:source>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#hasConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:label>hasConcern</rdfs:label>
+    <rdfs:comment>Links a student profile or query to a StudentConcern.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_mahapola_trust">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Mahapola Higher Education Scholarship Trust Fund</rdfs:label>
+    <slc:resourceTitle>Mahapola Higher Education Scholarship Trust Fund</slc:resourceTitle>
+    <slc:description>Administers Merit &amp; Ordinary undergraduate scholarships under Act No. 66 of 1981 (verify KDU-specific deadlines with Student Affairs/Registrar).</slc:description>
+    <slc:source>https://www.mahapola.lk/</slc:source>
+    <slc:eligibility>Eligible Sri Lankan undergraduates (verify current circular criteria)</slc:eligibility>
+    <slc:severityLevel>low</slc:severityLevel>
+    <slc:contactInfo>Tel: 011 268 5011 | Hotline: 078 180 0888 | Email: mahapola@mahapola.lk | Verify local deadlines with Student Affairs / Registrar</slc:contactInfo>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:applicableConcern>FinancialConcern</slc:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#FinancialConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:label>Financial Concern</rdfs:label>
+    <slc:description>UGC bursary (Circular 04/2025), Mahapola scholarships, fee deferment verification.</slc:description>
+    <slc:severityLevel>moderate</slc:severityLevel>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB07">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
@@ -273,19 +497,78 @@
     <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</slc:isInstitutionalVerified>
     <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AcademicConcern"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB06">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB03">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>UHKDU Department of Psychiatry and Local KDU Undergraduate Research Context</rdfs:label>
-    <slc:docId>KB06</slc:docId>
-    <slc:resourceTitle>UHKDU Department of Psychiatry and Local KDU Undergraduate Research Context</slc:resourceTitle>
-    <slc:description>Local KDU personalization: UHKDU Psychiatry (OPD Mon–Fri 08:00–16:00, +94 112 044 555, CBT/DBT/ACT) + Abhayasinghe stigma + IRC 2020 (n=393, 79.4%).</slc:description>
-    <slc:source>https://uhkdu.lk/service/psychiatry/ | Abhayasinghe (KDU) | KDU 13th IRC 2020 (ID 206)</slc:source>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <rdfs:label>UGC Commission Circular No. 934 — Career Guidance and Student Welfare</rdfs:label>
+    <slc:docId>KB03</slc:docId>
+    <slc:resourceTitle>UGC Commission Circular No. 934 — Career Guidance and Student Welfare</slc:resourceTitle>
+    <slc:description>UGC CGU mandate: school-to-university transition, study skills, time management, stress/conflict coping, career counselling.</slc:description>
+    <slc:source>https://www.ugc.ac.lk/attachments/779_Commission%20Circular%20No%20934.pdf</slc:source>
+    <slc:applicableConcern>AcademicConcern</slc:applicableConcern>
     <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AcademicConcern"/>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_district_mh_clinic">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>District Mental Health Clinic (MoH)</rdfs:label>
+    <slc:resourceTitle>District Mental Health Clinic (MoH)</slc:resourceTitle>
+    <slc:description>Consultant-led multidisciplinary community care with strict patient confidentiality.</slc:description>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>district mental health policy</slc:keyword>
     <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#ExamStressConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#eligibility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>eligibility</rdfs:label>
+    <rdfs:comment>Who is eligible to access the service or resource.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_uhkdu_psychiatry">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>UHKDU Department of Psychiatry (Hospital Referral)</rdfs:label>
+    <slc:resourceTitle>UHKDU Department of Psychiatry (Hospital Referral)</slc:resourceTitle>
+    <slc:description>Psychological assessment, CBT/DBT/ACT psychotherapy, inpatient/outpatient care, and crisis intervention.</slc:description>
+    <slc:source>https://uhkdu.lk/service/psychiatry/</slc:source>
+    <slc:eligibility>University students &amp; public OPD/inpatient care</slc:eligibility>
+    <slc:severityLevel>high</slc:severityLevel>
+    <slc:contactInfo>Werahera, Boralesgamuwa (10290) | OPD Mon-Fri 08:00-16:00 (Sun/PH Emergency) | 24/7: +94 112 044 555 | uhkdu@kdu.ac.lk</slc:contactInfo>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_crisis_safety_plan">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Immediate Crisis Safety Protocol</rdfs:label>
+    <slc:resourceTitle>Immediate Crisis Safety Protocol</slc:resourceTitle>
+    <slc:description>Bypass AI chat immediately and connect to 1990/1926/1333/Sumithrayo/UHKDU emergency care.</slc:description>
+    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>crisis safety emergency</slc:keyword>
     <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ExamStressConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:label>Exam Stress Concern</rdfs:label>
+    <slc:description>Exam anxiety, past-paper panic, revision overwhelm, Pomodoro, DASS-21 distress, self-efficacy.</slc:description>
+    <slc:severityLevel>moderate</slc:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB09">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>General Guidance on Emotional Wellbeing, Burnout, and Healthy Coping</rdfs:label>
+    <slc:docId>KB09</slc:docId>
+    <slc:resourceTitle>General Guidance on Emotional Wellbeing, Burnout, and Healthy Coping</slc:resourceTitle>
+    <slc:description>Burnout vs everyday fatigue, behavioural activation, daily shutdown routines, and when to seek professional care.</slc:description>
+    <slc:source>General evidence-based mental health literacy (not institutional policy)</slc:source>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</slc:isInstitutionalVerified>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#academic_concern_profile">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#AcademicConcern"/>
@@ -329,129 +612,27 @@
     <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_active_recall"/>
     <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_ugc_counsellor_cgee"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_cbt_dbt_act">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_behavioural_activation">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>CBT / DBT / ACT Psychotherapy</rdfs:label>
-    <slc:resourceTitle>CBT / DBT / ACT Psychotherapy</slc:resourceTitle>
-    <slc:description>Evidence-based therapies offered via UHKDU Dept. of Psychiatry and public hospitals.</slc:description>
+    <rdfs:label>Behavioural Activation</rdfs:label>
+    <slc:resourceTitle>Behavioural Activation</slc:resourceTitle>
+    <slc:description>One small achievable daily action to counter burnout and low motivation.</slc:description>
     <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
     <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>cbt dbt act psychotherapy</slc:keyword>
+    <slc:keyword>burnout behavioural activation</slc:keyword>
     <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#WellbeingConcern">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#GuidanceDocument">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:label>Wellbeing Concern</rdfs:label>
-    <slc:description>Burnout, stigma, confidentiality, student counsellors, anti-ragging/cyber-ragging, CGEE, MoH policy.</slc:description>
-    <slc:severityLevel>moderate</slc:severityLevel>
+    <rdfs:label>Guidance Document</rdfs:label>
+    <rdfs:comment>Curated knowledge base Markdown document (KB01–KB10).</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB10">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>General Guidance on University Adjustment, Hostel Life, and Sleep Hygiene</rdfs:label>
-    <slc:docId>KB10</slc:docId>
-    <slc:resourceTitle>General Guidance on University Adjustment, Hostel Life, and Sleep Hygiene</slc:resourceTitle>
-    <slc:description>First-semester hostel adjustment, homesickness, shared-room boundaries, wake-time stabilization, and sleep hygiene.</slc:description>
-    <slc:source>General evidence-based transition &amp; sleep guidance (not institutional policy)</slc:source>
-    <slc:applicableConcern>AdjustmentConcern</slc:applicableConcern>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</slc:isInstitutionalVerified>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_district_mh_clinic">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>District Mental Health Clinic (Ministry of Health)</rdfs:label>
-    <slc:resourceTitle>District Mental Health Clinic (Ministry of Health)</slc:resourceTitle>
-    <slc:description>Decentralized public mental health clinics with consultant-led multidisciplinary teams and medical confidentiality.</slc:description>
-    <slc:source>https://mentalhealth.health.gov.lk/</slc:source>
-    <slc:eligibility>All Sri Lankan residents via local District/Base/Teaching Hospital</slc:eligibility>
-    <slc:severityLevel>high</slc:severityLevel>
-    <slc:contactInfo>Access via nearest District/Base/Teaching Hospital OPD or call 1926 for district clinic referral</slc:contactInfo>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_sleep_hygiene">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Sleep Hygiene &amp; Wake-Time Anchor</rdfs:label>
-    <slc:resourceTitle>Sleep Hygiene &amp; Wake-Time Anchor</slc:resourceTitle>
-    <slc:description>Consistent wake time, afternoon caffeine cutoff, and screen dimming before sleep.</slc:description>
-    <slc:applicableConcern>AdjustmentConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>sleep hygiene insomnia</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_uhkdu_psychiatry">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>UHKDU Department of Psychiatry (KDU Local Service)</rdfs:label>
-    <slc:resourceTitle>UHKDU Department of Psychiatry (KDU Local Service)</slc:resourceTitle>
-    <slc:description>Psychological assessment, CBT/DBT/ACT psychotherapy, inpatient/outpatient care, and crisis intervention.</slc:description>
-    <slc:source>https://uhkdu.lk/service/psychiatry/</slc:source>
-    <slc:eligibility>KDU students &amp; public OPD/inpatient care</slc:eligibility>
-    <slc:severityLevel>high</slc:severityLevel>
-    <slc:contactInfo>Werahera, Boralesgamuwa (10290) | OPD Mon-Fri 08:00-16:00 (Sun/PH Emergency) | 24/7: +94 112 044 555 | uhkdu@kdu.ac.lk</slc:contactInfo>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB09">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>General Guidance on Emotional Wellbeing, Burnout, and Healthy Coping</rdfs:label>
-    <slc:docId>KB09</slc:docId>
-    <slc:resourceTitle>General Guidance on Emotional Wellbeing, Burnout, and Healthy Coping</slc:resourceTitle>
-    <slc:description>Burnout vs everyday fatigue, behavioural activation, daily shutdown routines, and when to seek professional care.</slc:description>
-    <slc:source>General evidence-based mental health literacy (not institutional policy)</slc:source>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</slc:isInstitutionalVerified>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#undergraduate_student_persona">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Example Sri Lankan Undergraduate Student</rdfs:label>
-    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#academic_concern_profile"/>
-    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#exam_stress_concern_profile"/>
-    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#wellbeing_concern_profile"/>
-    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#adjustment_concern_profile"/>
-    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#financial_concern_profile"/>
-    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#crisis_concern_profile"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_district_mh_clinic">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>District Mental Health Clinic (MoH)</rdfs:label>
-    <slc:resourceTitle>District Mental Health Clinic (MoH)</slc:resourceTitle>
-    <slc:description>Consultant-led multidisciplinary community care with strict patient confidentiality.</slc:description>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>district mental health policy</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_box_breathing">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Box &amp; 4-7-8 Breathing / 5-4-3-2-1 Grounding</rdfs:label>
-    <slc:resourceTitle>Box &amp; 4-7-8 Breathing / 5-4-3-2-1 Grounding</slc:resourceTitle>
-    <slc:description>Physiological calming and sensory grounding for racing heart during past papers/exams.</slc:description>
-    <slc:applicableConcern>ExamStressConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>box breathing grounding</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#ExamStressConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_sumithrayo">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Sri Lanka Sumithrayo</rdfs:label>
-    <slc:resourceTitle>Sri Lanka Sumithrayo</slc:resourceTitle>
-    <slc:description>Free, confidential emotional support and befriending for distress, loneliness, or suicidal thoughts.</slc:description>
-    <slc:source>https://srilankasumithrayo.lk/</slc:source>
-    <slc:eligibility>All residents in Sri Lanka (free, confidential)</slc:eligibility>
-    <slc:severityLevel>critical</slc:severityLevel>
-    <slc:contactInfo>Phone: 0707 308 308 | WhatsApp: 0767 520 620</slc:contactInfo>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#docId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>docId</rdfs:label>
+    <rdfs:comment>Canonical KB document identifier (KB01–KB10).</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_ugc_cgu">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
@@ -464,36 +645,56 @@
     <slc:keyword>career guidance cgu study skills</slc:keyword>
     <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AcademicConcern"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_ugc_counsellor_cgee">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>University Student Counsellor / CGEE (UGC Circular 07/2025)</rdfs:label>
-    <slc:resourceTitle>University Student Counsellor / CGEE (UGC Circular 07/2025)</slc:resourceTitle>
-    <slc:description>Confidential student counselling, Personal Tutor mentoring, anti-ragging/cyber-ragging reporting, and CGEE support.</slc:description>
-    <slc:source>https://www.ugc.ac.lk/attachments/2687_Commission%20Circular%2007-2025.pdf</slc:source>
-    <slc:eligibility>Enrolled university undergraduates</slc:eligibility>
-    <slc:severityLevel>moderate</slc:severityLevel>
-    <slc:contactInfo>Verify campus Senior Student Counsellor / CGEE contact hours via official university notices</slc:contactInfo>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#applicableConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>applicableConcern</rdfs:label>
+    <rdfs:comment>Canonical concern category tag matching KB metadata.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB01">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>National Mental Health Policy of Sri Lanka 2020–2030 (Ministry of Health)</rdfs:label>
-    <slc:docId>KB01</slc:docId>
-    <slc:resourceTitle>National Mental Health Policy of Sri Lanka 2020–2030 (Ministry of Health)</slc:resourceTitle>
-    <slc:description>MoH Directorate of Mental Health framework: district network, consultant-led teams, dignity, and strict medical confidentiality.</slc:description>
-    <slc:source>https://www.health.gov.lk/wp-content/uploads/2022/10/National-Mental-Health-Policy-2020-2030-compressed.pdf</slc:source>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#keyword">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>keyword</rdfs:label>
+    <rdfs:comment>Colloquial trigger phrase or synonym for concern detection.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ReferralService">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label>Referral Service</rdfs:label>
     <rdfs:comment>Verified Sri Lankan national, institutional, or clinical support endpoint.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#undergraduate_student_persona">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Example Sri Lankan Undergraduate Student</rdfs:label>
+    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#academic_concern_profile"/>
+    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#exam_stress_concern_profile"/>
+    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#wellbeing_concern_profile"/>
+    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#adjustment_concern_profile"/>
+    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#financial_concern_profile"/>
+    <slc:hasConcern rdf:resource="http://sl-ug-counselling.lk/ontology#crisis_concern_profile"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#supportedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:range rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
+    <rdfs:label>supportedBy</rdfs:label>
+    <rdfs:comment>Maps a concern to curated GuidanceDocuments.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_active_recall">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Active Recall &amp; Spaced Repetition</rdfs:label>
+    <slc:resourceTitle>Active Recall &amp; Spaced Repetition</slc:resourceTitle>
+    <slc:description>Closed-note retrieval practice and expanding review intervals instead of passive re-reading.</slc:description>
+    <slc:applicableConcern>AcademicConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>active recall spaced repetition</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#resourceTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>resourceTitle</rdfs:label>
+    <rdfs:comment>Display title for resources, documents, or referral services.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_cccline_1333">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
@@ -508,148 +709,18 @@
     <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
     <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#financial_concern_profile">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#FinancialConcern"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>FinancialConcern Profile</rdfs:label>
-    <slc:applicableConcern>FinancialConcern</slc:applicableConcern>
-    <slc:severityLevel>moderate</slc:severityLevel>
-    <slc:keyword>tuition</slc:keyword>
-    <slc:keyword>fee</slc:keyword>
-    <slc:keyword>fees</slc:keyword>
-    <slc:keyword>deferment</slc:keyword>
-    <slc:keyword>defer</slc:keyword>
-    <slc:keyword>installment</slc:keyword>
-    <slc:keyword>payment</slc:keyword>
-    <slc:keyword>bursary</slc:keyword>
-    <slc:keyword>bursaries</slc:keyword>
-    <slc:keyword>mahapola</slc:keyword>
-    <slc:keyword>scholarship</slc:keyword>
-    <slc:keyword>scholarships</slc:keyword>
-    <slc:keyword>financial aid</slc:keyword>
-    <slc:keyword>financial stress</slc:keyword>
-    <slc:keyword>money</slc:keyword>
-    <slc:keyword>afford</slc:keyword>
-    <slc:keyword>circular 04/2025</slc:keyword>
-    <slc:keyword>parental income</slc:keyword>
-    <slc:keyword>deadline</slc:keyword>
-    <slc:keyword>registrar</slc:keyword>
-    <slc:keyword>student affairs</slc:keyword>
-    <slc:keyword>finance division</slc:keyword>
-    <slc:supportedBy rdf:resource="http://sl-ug-counselling.lk/ontology#doc_KB05"/>
-    <slc:recommendsResource rdf:resource="http://sl-ug-counselling.lk/ontology#res_mahapola_bursary"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_nimh_1926"/>
-    <slc:requiresReferral rdf:resource="http://sl-ug-counselling.lk/ontology#ref_mahapola_trust"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_behavioural_activation">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Behavioural Activation</rdfs:label>
-    <slc:resourceTitle>Behavioural Activation</slc:resourceTitle>
-    <slc:description>One small achievable daily action to counter burnout and low motivation.</slc:description>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>burnout behavioural activation</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB04">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>UGC Commission Circular No. 07/2025 — Student Counselling, Welfare and Anti-Ragging</rdfs:label>
-    <slc:docId>KB04</slc:docId>
-    <slc:resourceTitle>UGC Commission Circular No. 07/2025 — Student Counselling, Welfare and Anti-Ragging</slc:resourceTitle>
-    <slc:description>UGC framework: Student Counsellors, Personal Tutors, anti-ragging/cyber-ragging prevention, confidential reporting, CGEE, psychiatric referrals.</slc:description>
-    <slc:source>https://www.ugc.ac.lk/attachments/2687_Commission%20Circular%2007-2025.pdf</slc:source>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#belongsToCategory">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-    <rdfs:range rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:label>belongsToCategory</rdfs:label>
-    <rdfs:comment>Assigns a document or resource to a concern category.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB02">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Verified Sri Lankan National Crisis and Mental Health Helplines</rdfs:label>
-    <slc:docId>KB02</slc:docId>
-    <slc:resourceTitle>Verified Sri Lankan National Crisis and Mental Health Helplines</slc:resourceTitle>
-    <slc:description>Verified 24/7 crisis endpoints: 1990 Suwa Seriya, 1926 NIMH, 1333 CCCline (EN/SI/TA), Sumithrayo (0707 308 308 / WA 0767 520 620).</slc:description>
-    <slc:source>https://nimh.health.gov.lk/ | https://1333.lk/ | https://srilankasumithrayo.lk/</slc:source>
-    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_mahapola_bursary">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Mahapola / UGC Bursary Framework</rdfs:label>
-    <slc:resourceTitle>Mahapola / UGC Bursary Framework</slc:resourceTitle>
-    <slc:description>Act 66 of 1981 scholarships and Circular 04/2025 bursaries; verify local deadlines directly.</slc:description>
-    <slc:applicableConcern>FinancialConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>mahapola bursary scholarship</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#FinancialConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_antiragging_reporting">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Anti-Ragging &amp; Confidential Reporting</rdfs:label>
-    <slc:resourceTitle>Anti-Ragging &amp; Confidential Reporting</slc:resourceTitle>
-    <slc:description>Protected reporting for ragging, cyber-ragging, and gender-based harassment (CGEE).</slc:description>
-    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>anti-ragging cyber-ragging confidential reporting</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB03">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>UGC Commission Circular No. 934 — Career Guidance and Student Welfare</rdfs:label>
-    <slc:docId>KB03</slc:docId>
-    <slc:resourceTitle>UGC Commission Circular No. 934 — Career Guidance and Student Welfare</slc:resourceTitle>
-    <slc:description>UGC CGU mandate: school-to-university transition, study skills, time management, stress/conflict coping, career counselling.</slc:description>
-    <slc:source>https://www.ugc.ac.lk/attachments/779_Commission%20Circular%20No%20934.pdf</slc:source>
-    <slc:applicableConcern>AcademicConcern</slc:applicableConcern>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AcademicConcern"/>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_crisis_safety_plan">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Immediate Crisis Safety Protocol</rdfs:label>
-    <slc:resourceTitle>Immediate Crisis Safety Protocol</slc:resourceTitle>
-    <slc:description>Bypass AI chat immediately and connect to 1990/1926/1333/Sumithrayo/UHKDU emergency care.</slc:description>
-    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>crisis safety emergency</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#CrisisConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#supportedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:range rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
-    <rdfs:label>supportedBy</rdfs:label>
-    <rdfs:comment>Maps a concern to curated GuidanceDocuments.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_mahapola_trust">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_sumithrayo">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Mahapola Higher Education Scholarship Trust Fund</rdfs:label>
-    <slc:resourceTitle>Mahapola Higher Education Scholarship Trust Fund</slc:resourceTitle>
-    <slc:description>Administers Merit &amp; Ordinary undergraduate scholarships under Act No. 66 of 1981 (verify KDU-specific deadlines with Student Affairs/Registrar).</slc:description>
-    <slc:source>https://www.mahapola.lk/</slc:source>
-    <slc:eligibility>Eligible Sri Lankan undergraduates (verify current circular criteria)</slc:eligibility>
-    <slc:severityLevel>low</slc:severityLevel>
-    <slc:contactInfo>Tel: 011 268 5011 | Hotline: 078 180 0888 | Email: mahapola@mahapola.lk | Verify local deadlines with Student Affairs / Registrar</slc:contactInfo>
+    <rdfs:label>Sri Lanka Sumithrayo</rdfs:label>
+    <slc:resourceTitle>Sri Lanka Sumithrayo</slc:resourceTitle>
+    <slc:description>Free, confidential emotional support and befriending for distress, loneliness, or suicidal thoughts.</slc:description>
+    <slc:source>https://srilankasumithrayo.lk/</slc:source>
+    <slc:eligibility>All residents in Sri Lanka (free, confidential)</slc:eligibility>
+    <slc:severityLevel>critical</slc:severityLevel>
+    <slc:contactInfo>Phone: 0707 308 308 | WhatsApp: 0767 520 620</slc:contactInfo>
     <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:applicableConcern>FinancialConcern</slc:applicableConcern>
+    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB08">
     <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
@@ -663,95 +734,23 @@
     <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</slc:isInstitutionalVerified>
     <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#ExamStressConcern"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#isInstitutionalVerified">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
-    <rdfs:label>isInstitutionalVerified</rdfs:label>
-    <rdfs:comment>True only for verified MoH/UGC/Mahapola/SL/KDU sources.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ref_suwa_seriya_1990">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#ReferralService"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>1990 — Suwa Seriya National Emergency Ambulance</rdfs:label>
-    <slc:resourceTitle>1990 — Suwa Seriya National Emergency Ambulance</slc:resourceTitle>
-    <slc:description>Immediate medical emergency response for active self-harm attempts or physical danger.</slc:description>
-    <slc:source>Official Sri Lanka National Emergency Service</slc:source>
-    <slc:eligibility>All residents in Sri Lanka (immediate emergency)</slc:eligibility>
-    <slc:severityLevel>critical</slc:severityLevel>
-    <slc:contactInfo>Call: 1990 (24/7 emergency ambulance)</slc:contactInfo>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:applicableConcern>CrisisConcern</slc:applicableConcern>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_hostel_routine">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Hostel Transition &amp; Quiet-Hour Routine</rdfs:label>
-    <slc:resourceTitle>Hostel Transition &amp; Quiet-Hour Routine</slc:resourceTitle>
-    <slc:description>Roommate boundary chats, family check-ins, and separating study from sleep spaces.</slc:description>
-    <slc:applicableConcern>AdjustmentConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>hostel homesickness routine</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#AdjustmentConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <rdfs:label>Sri Lankan Undergraduate Counselling Ontology (CW-01)</rdfs:label>
-    <rdfs:comment>OWL/RDF ontology supporting Ontology-Enhanced RAG counselling chatbot for Sri Lankan undergraduates with KDU/UHKDU local personalization (41_CS32082 CW-01).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#severityLevel">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label>severityLevel</rdfs:label>
-    <rdfs:comment>Severity classification: low, moderate, high, or critical.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#doc_KB05">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#GuidanceDocument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>UGC Bursary (Circular 04/2025) and Mahapola Higher Education Scholarship Trust Fund</rdfs:label>
-    <slc:docId>KB05</slc:docId>
-    <slc:resourceTitle>UGC Bursary (Circular 04/2025) and Mahapola Higher Education Scholarship Trust Fund</slc:resourceTitle>
-    <slc:description>National financial aid: UGC Bursary eligibility (citizen, full-time, income/siblings) &amp; Mahapola (Act 66 of 1981). Verify KDU deadlines directly.</slc:description>
-    <slc:source>https://www.ugc.ac.lk/attachments/2670_Commission%20Circular%20No.%2004-2025.pdf | https://www.mahapola.lk/</slc:source>
-    <slc:applicableConcern>FinancialConcern</slc:applicableConcern>
-    <slc:isInstitutionalVerified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</slc:isInstitutionalVerified>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#FinancialConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_pomodoro">
-    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label>Pomodoro Technique</rdfs:label>
-    <slc:resourceTitle>Pomodoro Technique</slc:resourceTitle>
-    <slc:description>25-minute focused revision sprints with 5-minute breaks to reduce exam overwhelm.</slc:description>
-    <slc:applicableConcern>ExamStressConcern</slc:applicableConcern>
-    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
-    <slc:keyword>pomodoro revision timetable</slc:keyword>
-    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#ExamStressConcern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#AdjustmentConcern">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:label>Adjustment Concern</rdfs:label>
-    <slc:description>School-to-university transition, hostel life, homesickness, roommate boundaries, sleep hygiene.</slc:description>
-    <slc:severityLevel>low</slc:severityLevel>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#recommendsResource">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#belongsToCategory">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:range rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
-    <rdfs:label>recommendsResource</rdfs:label>
-    <rdfs:comment>Links a concern to evidence-based SupportResources.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:label>belongsToCategory</rdfs:label>
+    <rdfs:comment>Assigns a document or resource to a concern category.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#description">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label>description</rdfs:label>
-    <rdfs:comment>Concise grounded summary used for ontology-enhanced prompting.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#docId">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label>docId</rdfs:label>
-    <rdfs:comment>Canonical KB document identifier (KB01–KB10).</rdfs:comment>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#res_personal_tutor_counsellor">
+    <rdf:type rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Student Counsellor &amp; Personal Tutor</rdfs:label>
+    <slc:resourceTitle>Student Counsellor &amp; Personal Tutor</slc:resourceTitle>
+    <slc:description>UGC Circular 07/2025 first-line mentoring, confidential listening, and referral support.</slc:description>
+    <slc:applicableConcern>WellbeingConcern</slc:applicableConcern>
+    <slc:eligibility>Sri Lankan undergraduates</slc:eligibility>
+    <slc:keyword>student counsellor personal tutor</slc:keyword>
+    <slc:belongsToCategory rdf:resource="http://sl-ug-counselling.lk/ontology#WellbeingConcern"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#contactInfo">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
@@ -759,12 +758,12 @@
     <rdfs:label>contactInfo</rdfs:label>
     <rdfs:comment>Verified phone, SMS/WhatsApp, email, address, or OPD hours.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#ExamStressConcern">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#AcademicConcern">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:label>Exam Stress Concern</rdfs:label>
-    <slc:description>Exam anxiety, past-paper panic, revision overwhelm, Pomodoro, perceived stress, self-efficacy.</slc:description>
-    <slc:severityLevel>moderate</slc:severityLevel>
+    <rdfs:label>Academic Concern</rdfs:label>
+    <slc:description>Study planning, active recall, heavy modules, CGU workshops, time management, academic mentoring.</slc:description>
+    <slc:severityLevel>low</slc:severityLevel>
   </rdf:Description>
   <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#requiresReferral">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -773,34 +772,35 @@
     <rdfs:label>requiresReferral</rdfs:label>
     <rdfs:comment>Links a concern to verified ReferralServices.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#FinancialConcern">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:label>Financial Concern</rdfs:label>
-    <slc:description>UGC bursary (Circular 04/2025), Mahapola scholarships, fee deferment verification.</slc:description>
-    <slc:severityLevel>moderate</slc:severityLevel>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#hasConcern">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-    <rdfs:range rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
-    <rdfs:label>hasConcern</rdfs:label>
-    <rdfs:comment>Links a student profile or query to a StudentConcern.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#eligibility">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#severityLevel">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label>eligibility</rdfs:label>
-    <rdfs:comment>Who is eligible to access the service or resource.</rdfs:comment>
+    <rdfs:label>severityLevel</rdfs:label>
+    <rdfs:comment>Severity classification: low, moderate, high, or critical.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#StudentConcern">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Student Concern</rdfs:label>
-    <rdfs:comment>Root class for undergraduate counselling concerns.</rdfs:comment>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#recommendsResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:range rdf:resource="http://sl-ug-counselling.lk/ontology#SupportResource"/>
+    <rdfs:label>recommendsResource</rdfs:label>
+    <rdfs:comment>Links a concern to evidence-based SupportResources.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#GuidanceDocument">
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>source</rdfs:label>
+    <rdfs:comment>Verified URL, circular reference, citation, or general guidance label.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#CrisisConcern">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Guidance Document</rdfs:label>
-    <rdfs:comment>Curated knowledge base Markdown document (KB01–KB10).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://sl-ug-counselling.lk/ontology#StudentConcern"/>
+    <rdfs:label>Crisis Concern</rdfs:label>
+    <slc:description>Suicidal ideation, self-harm risk, imminent safety danger, medical emergency.</slc:description>
+    <slc:severityLevel>critical</slc:severityLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://sl-ug-counselling.lk/ontology#SupportResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Support Resource</rdfs:label>
+    <rdfs:comment>National institutional mechanism, coping skill, or therapeutic intervention.</rdfs:comment>
   </rdf:Description>
 </rdf:RDF>

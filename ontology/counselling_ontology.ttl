@@ -278,6 +278,7 @@ slc:exam_stress_concern_profile a slc:ExamStressConcern,
         "blanking out",
         "cram",
         "cramming",
+        "dass-21",
         "exam",
         "exam anxiety",
         "exam stress",
@@ -292,7 +293,6 @@ slc:exam_stress_concern_profile a slc:ExamStressConcern,
         "past papers",
         "perceived stress",
         "pomodoro",
-        "pss-10",
         "revision",
         "self-efficacy",
         "test anxiety",
@@ -621,16 +621,16 @@ slc:FinancialConcern a owl:Class ;
 
 slc:doc_KB06 a slc:GuidanceDocument,
         owl:NamedIndividual ;
-    rdfs:label "UHKDU Department of Psychiatry and Local KDU Undergraduate Research Context" ;
+    rdfs:label "Sri Lankan Medical Evidence on Undergraduate Mental Health and Hospital Psychiatry Services" ;
     slc:applicableConcern "WellbeingConcern" ;
     slc:belongsToCategory slc:CrisisConcern,
         slc:ExamStressConcern,
         slc:WellbeingConcern ;
-    slc:description "Local KDU personalization: UHKDU Psychiatry (OPD Mon–Fri 08:00–16:00, +94 112 044 555, CBT/DBT/ACT) + Abhayasinghe stigma + IRC 2020 (n=393, 79.4%)." ;
+    slc:description "Peer-reviewed SL medical evidence: DASS-21 undergraduate stress/anxiety/depression (53.7%/41.8%/63.8%, n=359) + UHKDU Psychiatry OPD (+94 112 044 555, CBT/DBT/ACT)." ;
     slc:docId "KB06" ;
     slc:isInstitutionalVerified true ;
-    slc:resourceTitle "UHKDU Department of Psychiatry and Local KDU Undergraduate Research Context" ;
-    slc:source "https://uhkdu.lk/service/psychiatry/ | Abhayasinghe (KDU) | KDU 13th IRC 2020 (ID 206)" .
+    slc:resourceTitle "Sri Lankan Medical Evidence on Undergraduate Mental Health and Hospital Psychiatry Services" ;
+    slc:source "Sri Lanka Journal of Psychiatry (2022) Vol 13(1) | Pathirana et al. (2023) PubMed/NIH | https://uhkdu.lk/service/psychiatry/" .
 
 slc:ref_cccline_1333 a slc:ReferralService,
         owl:NamedIndividual ;
@@ -670,13 +670,13 @@ slc:ref_ugc_counsellor_cgee a slc:ReferralService,
 
 slc:ref_uhkdu_psychiatry a slc:ReferralService,
         owl:NamedIndividual ;
-    rdfs:label "UHKDU Department of Psychiatry (KDU Local Service)" ;
+    rdfs:label "UHKDU Department of Psychiatry (Hospital Referral)" ;
     slc:applicableConcern "WellbeingConcern" ;
     slc:contactInfo "Werahera, Boralesgamuwa (10290) | OPD Mon-Fri 08:00-16:00 (Sun/PH Emergency) | 24/7: +94 112 044 555 | uhkdu@kdu.ac.lk" ;
     slc:description "Psychological assessment, CBT/DBT/ACT psychotherapy, inpatient/outpatient care, and crisis intervention." ;
-    slc:eligibility "KDU students & public OPD/inpatient care" ;
+    slc:eligibility "University students & public OPD/inpatient care" ;
     slc:isInstitutionalVerified true ;
-    slc:resourceTitle "UHKDU Department of Psychiatry (KDU Local Service)" ;
+    slc:resourceTitle "UHKDU Department of Psychiatry (Hospital Referral)" ;
     slc:severityLevel "high" ;
     slc:source "https://uhkdu.lk/service/psychiatry/" .
 
@@ -706,7 +706,7 @@ slc:AdjustmentConcern a owl:Class ;
 
 slc:ExamStressConcern a owl:Class ;
     rdfs:label "Exam Stress Concern" ;
-    slc:description "Exam anxiety, past-paper panic, revision overwhelm, Pomodoro, perceived stress, self-efficacy." ;
+    slc:description "Exam anxiety, past-paper panic, revision overwhelm, Pomodoro, DASS-21 distress, self-efficacy." ;
     slc:severityLevel "moderate" ;
     rdfs:subClassOf slc:StudentConcern .
 
